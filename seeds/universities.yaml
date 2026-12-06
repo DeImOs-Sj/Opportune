@@ -1,0 +1,114 @@
+# Top universities by country. List order is roughly by ranking (refresh yearly
+# when QS/THE publish, usually Jun–Oct).
+# tier: priority = scraped deeply; global = checked weekly.
+# Countries in profile.yaml `priority_countries` get tier=priority automatically.
+
+NL:
+  - {id: tudelft, name: TU Delft, city: Delft, website: https://www.tudelft.nl}
+  - {id: uva, name: University of Amsterdam, city: Amsterdam, website: https://www.uva.nl}
+  - {id: uu, name: Utrecht University, city: Utrecht, website: https://www.uu.nl}
+  - {id: leiden, name: Leiden University, city: Leiden, website: https://www.universiteitleiden.nl}
+  - {id: eur, name: Erasmus University Rotterdam, city: Rotterdam, website: https://www.eur.nl}
+  - {id: rug, name: University of Groningen, city: Groningen, website: https://www.rug.nl}
+  - {id: wur, name: Wageningen University & Research, city: Wageningen, website: https://www.wur.nl}
+  - {id: tue, name: Eindhoven University of Technology, city: Eindhoven, website: https://www.tue.nl}
+  - {id: utwente, name: University of Twente, city: Enschede, website: https://www.utwente.nl}
+  - {id: ru, name: Radboud University, city: Nijmegen, website: https://www.ru.nl}
+  - {id: maastricht, name: Maastricht University, city: Maastricht, website: https://www.maastrichtuniversity.nl}
+  - {id: vu, name: Vrije Universiteit Amsterdam, city: Amsterdam, website: https://vu.nl}
+  - {id: tilburg, name: Tilburg University, city: Tilburg, website: https://www.tilburguniversity.edu}
+
+US:
+  - {id: mit, name: Massachusetts Institute of Technology, city: Cambridge MA, website: https://www.mit.edu}
+  - {id: stanford, name: Stanford University, city: Stanford CA, website: https://www.stanford.edu}
+  - {id: harvard, name: Harvard University, city: Cambridge MA, website: https://www.harvard.edu}
+  - {id: caltech, name: California Institute of Technology, city: Pasadena CA, website: https://www.caltech.edu}
+  - {id: princeton, name: Princeton University, city: Princeton NJ, website: https://www.princeton.edu}
+  - {id: yale, name: Yale University, city: New Haven CT, website: https://www.yale.edu}
+  - {id: uchicago, name: University of Chicago, city: Chicago IL, website: https://www.uchicago.edu}
+  - {id: columbia, name: Columbia University, city: New York NY, website: https://www.columbia.edu}
+  - {id: upenn, name: University of Pennsylvania, city: Philadelphia PA, website: https://www.upenn.edu}
+  - {id: jhu, name: Johns Hopkins University, city: Baltimore MD, website: https://www.jhu.edu}
+  - {id: cornell, name: Cornell University, city: Ithaca NY, website: https://www.cornell.edu}
+  - {id: berkeley, name: UC Berkeley, city: Berkeley CA, website: https://www.berkeley.edu}
+  - {id: cmu, name: Carnegie Mellon University, city: Pittsburgh PA, website: https://www.cmu.edu}
+  - {id: umich, name: University of Michigan, city: Ann Arbor MI, website: https://umich.edu}
+  - {id: ucla, name: UCLA, city: Los Angeles CA, website: https://www.ucla.edu}
+  - {id: amherst, name: Amherst College, city: Amherst MA, website: https://www.amherst.edu, notes: need-blind for internationals}
+  - {id: dartmouth, name: Dartmouth College, city: Hanover NH, website: https://home.dartmouth.edu, notes: need-blind for internationals}
+  - {id: bowdoin, name: Bowdoin College, city: Brunswick ME, website: https://www.bowdoin.edu, notes: need-blind for internationals}
+
+GB:
+  - {id: oxford, name: University of Oxford, city: Oxford, website: https://www.ox.ac.uk}
+  - {id: cambridge, name: University of Cambridge, city: Cambridge, website: https://www.cam.ac.uk}
+  - {id: imperial, name: Imperial College London, city: London, website: https://www.imperial.ac.uk}
+  - {id: ucl, name: University College London, city: London, website: https://www.ucl.ac.uk}
+  - {id: lse, name: London School of Economics, city: London, website: https://www.lse.ac.uk}
+  - {id: edinburgh, name: University of Edinburgh, city: Edinburgh, website: https://www.ed.ac.uk}
+  - {id: kcl, name: King's College London, city: London, website: https://www.kcl.ac.uk}
+  - {id: manchester, name: University of Manchester, city: Manchester, website: https://www.manchester.ac.uk}
+  - {id: bristol, name: University of Bristol, city: Bristol, website: https://www.bristol.ac.uk}
+  - {id: warwick, name: University of Warwick, city: Coventry, website: https://warwick.ac.uk}
+  - {id: glasgow, name: University of Glasgow, city: Glasgow, website: https://www.gla.ac.uk}
+  - {id: durham, name: Durham University, city: Durham, website: https://www.durham.ac.uk}
+  - {id: standrews, name: University of St Andrews, city: St Andrews, website: https://www.st-andrews.ac.uk}
+
+SG:
+  - {id: nus, name: National University of Singapore, city: Singapore, website: https://nus.edu.sg}
+  - {id: ntu, name: Nanyang Technological University, city: Singapore, website: https://www.ntu.edu.sg}
+  - {id: smu, name: Singapore Management University, city: Singapore, website: https://www.smu.edu.sg}
+  - {id: sutd, name: Singapore University of Technology and Design, city: Singapore, website: https://www.sutd.edu.sg}
+
+JP:
+  - {id: utokyo, name: University of Tokyo, city: Tokyo, website: https://www.u-tokyo.ac.jp}
+  - {id: kyoto, name: Kyoto University, city: Kyoto, website: https://www.kyoto-u.ac.jp}
+  - {id: osaka, name: Osaka University, city: Osaka, website: https://www.osaka-u.ac.jp}
+  - {id: tohoku, name: Tohoku University, city: Sendai, website: https://www.tohoku.ac.jp}
+  - {id: isct, name: Institute of Science Tokyo, city: Tokyo, website: https://www.isct.ac.jp}
+  - {id: nagoya, name: Nagoya University, city: Nagoya, website: https://www.nagoya-u.ac.jp}
+  - {id: kyushu, name: Kyushu University, city: Fukuoka, website: https://www.kyushu-u.ac.jp}
+  - {id: hokkaido, name: Hokkaido University, city: Sapporo, website: https://www.global.hokudai.ac.jp}
+  - {id: keio, name: Keio University, city: Tokyo, website: https://www.keio.ac.jp}
+  - {id: waseda, name: Waseda University, city: Tokyo, website: https://www.waseda.jp}
+
+MY:
+  - {id: um, name: Universiti Malaya, city: Kuala Lumpur, website: https://www.um.edu.my}
+  - {id: ukm, name: Universiti Kebangsaan Malaysia, city: Bangi, website: https://www.ukm.my}
+  - {id: upm, name: Universiti Putra Malaysia, city: Serdang, website: https://www.upm.edu.my}
+  - {id: usm, name: Universiti Sains Malaysia, city: Penang, website: https://www.usm.my}
+  - {id: utm, name: Universiti Teknologi Malaysia, city: Johor Bahru, website: https://www.utm.my}
+  - {id: utp, name: Universiti Teknologi PETRONAS, city: Seri Iskandar, website: https://www.utp.edu.my}
+  - {id: taylors, name: Taylor's University, city: Subang Jaya, website: https://university.taylors.edu.my}
+  - {id: ucsi, name: UCSI University, city: Kuala Lumpur, website: https://www.ucsiuniversity.edu.my}
+  - {id: monash-my, name: Monash University Malaysia, city: Subang Jaya, website: https://www.monash.edu.my}
+  - {id: nottingham-my, name: University of Nottingham Malaysia, city: Semenyih, website: https://www.nottingham.edu.my}
+  - {id: sunway, name: Sunway University, city: Subang Jaya, website: https://sunwayuniversity.edu.my}
+
+AE:
+  - {id: ku, name: Khalifa University, city: Abu Dhabi, website: https://www.ku.ac.ae}
+  - {id: mbzuai, name: MBZUAI, city: Abu Dhabi, website: https://mbzuai.ac.ae}
+  - {id: nyuad, name: NYU Abu Dhabi, city: Abu Dhabi, website: https://nyuad.nyu.edu}
+  - {id: uaeu, name: UAE University, city: Al Ain, website: https://www.uaeu.ac.ae}
+  - {id: aus, name: American University of Sharjah, city: Sharjah, website: https://www.aus.edu}
+  - {id: sharjah, name: University of Sharjah, city: Sharjah, website: https://www.sharjah.ac.ae}
+  - {id: aud, name: American University in Dubai, city: Dubai, website: https://www.aud.edu}
+  - {id: udubai, name: University of Dubai, city: Dubai, website: https://ud.ac.ae}
+  - {id: hw-dubai, name: Heriot-Watt University Dubai, city: Dubai, website: https://www.hw.ac.uk/dubai}
+  - {id: mdx-dubai, name: Middlesex University Dubai, city: Dubai, website: https://www.mdx.ac.ae}
+  - {id: bits-dubai, name: BITS Pilani Dubai, city: Dubai, website: https://www.bits-pilani.ac.in/dubai}
+
+# --- Global: generous funders outside the priority list (checked daily anyway) ---
+SA:
+  - {id: kaust, name: KAUST, city: Thuwal, website: https://www.kaust.edu.sa}
+CH:
+  - {id: ethz, name: ETH Zurich, city: Zurich, website: https://ethz.ch}
+HK:
+  - {id: hku, name: University of Hong Kong, city: Hong Kong, website: https://www.hku.hk}
+  - {id: hkust, name: HKUST, city: Hong Kong, website: https://hkust.edu.hk}
+  - {id: cuhk, name: Chinese University of Hong Kong, city: Hong Kong, website: https://www.cuhk.edu.hk}
+KR:
+  - {id: kaist, name: KAIST, city: Daejeon, website: https://www.kaist.ac.kr}
+CA:
+  - {id: utoronto, name: University of Toronto, city: Toronto, website: https://www.utoronto.ca}
+DE:
+  - {id: tum, name: Technical University of Munich, city: Munich, website: https://www.tum.de}

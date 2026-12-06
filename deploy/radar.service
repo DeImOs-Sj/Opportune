@@ -1,0 +1,19 @@
+# systemd user service. Install:
+#   mkdir -p ~/.config/systemd/user
+#   cp deploy/radar.service deploy/radar.timer ~/.config/systemd/user/
+#   (edit WorkingDirectory below to where you cloned the project)
+#   echo 'GEMINI_API_KEY=...' > ~/.config/scholarship-radar.env   (plus TELEGRAM_* / SMTP_* if used)
+#   chmod 600 ~/.config/scholarship-radar.env
+#   systemctl --user daemon-reload && systemctl --user enable --now radar.timer
+#   systemctl --user list-timers radar.timer        # check next run
+#   journalctl --user -u radar.service -n 100       # logs
+[Unit]
+Description=Scholarship Radar daily run
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/scholarship-radar
+EnvironmentFile=-%h/.config/scholarship-radar.env
+ExecStart=%h/.local/bin/uv run radar run --send

@@ -1,0 +1,5249 @@
+{
+ "schema": 1,
+ "generated": "2026-12-03",
+ "closing_soon_days": 14,
+ "nationality_groups": {
+  "EEA": [
+   "AT",
+   "BE",
+   "BG",
+   "CH",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "IT",
+   "LI",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
+  "ASEAN": [
+   "BN",
+   "ID",
+   "KH",
+   "LA",
+   "MM",
+   "MY",
+   "PH",
+   "SG",
+   "TH",
+   "TL",
+   "VN"
+  ],
+  "AFRICA": [
+   "AO",
+   "BF",
+   "BI",
+   "BJ",
+   "BW",
+   "CD",
+   "CF",
+   "CG",
+   "CI",
+   "CM",
+   "CV",
+   "DJ",
+   "DZ",
+   "EG",
+   "ER",
+   "ET",
+   "GA",
+   "GH",
+   "GM",
+   "GN",
+   "GQ",
+   "GW",
+   "KE",
+   "KM",
+   "LR",
+   "LS",
+   "LY",
+   "MA",
+   "MG",
+   "ML",
+   "MR",
+   "MU",
+   "MW",
+   "MZ",
+   "NA",
+   "NE",
+   "NG",
+   "RW",
+   "SC",
+   "SD",
+   "SL",
+   "SN",
+   "SO",
+   "SS",
+   "ST",
+   "SZ",
+   "TD",
+   "TG",
+   "TN",
+   "TZ",
+   "UG",
+   "ZA",
+   "ZM",
+   "ZW"
+  ],
+  "ARAB": [
+   "AE",
+   "BH",
+   "DJ",
+   "DZ",
+   "EG",
+   "IQ",
+   "JO",
+   "KM",
+   "KW",
+   "LB",
+   "LY",
+   "MA",
+   "MR",
+   "OM",
+   "PS",
+   "QA",
+   "SA",
+   "SD",
+   "SO",
+   "SY",
+   "TN",
+   "YE"
+  ]
+ },
+ "unknown_nationality_tags": [
+  "COMMONWEALTH",
+  "DEVELOPING",
+  "LISTED",
+  "PARTNER"
+ ],
+ "reminders": {
+  "days_before": [
+   30,
+   14,
+   7,
+   3,
+   1
+  ],
+  "opening_days_before": [
+   7,
+   0
+  ],
+  "weekly_overview": "monday",
+  "overview_days": 45
+ },
+ "countries": {
+  "AE": {
+   "name": "UAE",
+   "flag": "🇦🇪"
+  },
+  "ANY": {
+   "name": "Anywhere (portable)",
+   "flag": "🌍"
+  },
+  "AU": {
+   "name": "Australia",
+   "flag": "🇦🇺"
+  },
+  "CA": {
+   "name": "Canada",
+   "flag": "🇨🇦"
+  },
+  "CH": {
+   "name": "Switzerland",
+   "flag": "🇨🇭"
+  },
+  "CN": {
+   "name": "China",
+   "flag": "🇨🇳"
+  },
+  "DE": {
+   "name": "Germany",
+   "flag": "🇩🇪"
+  },
+  "EU": {
+   "name": "Europe (multi-country)",
+   "flag": "🇪🇺"
+  },
+  "FR": {
+   "name": "France",
+   "flag": "🇫🇷"
+  },
+  "GB": {
+   "name": "UK",
+   "flag": "🇬🇧"
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "flag": "🇭🇰"
+  },
+  "HU": {
+   "name": "Hungary",
+   "flag": "🇭🇺"
+  },
+  "IE": {
+   "name": "Ireland",
+   "flag": "🇮🇪"
+  },
+  "IT": {
+   "name": "Italy",
+   "flag": "🇮🇹"
+  },
+  "JP": {
+   "name": "Japan",
+   "flag": "🇯🇵"
+  },
+  "KR": {
+   "name": "South Korea",
+   "flag": "🇰🇷"
+  },
+  "MY": {
+   "name": "Malaysia",
+   "flag": "🇲🇾"
+  },
+  "NL": {
+   "name": "Netherlands",
+   "flag": "🇳🇱"
+  },
+  "SA": {
+   "name": "Saudi Arabia",
+   "flag": "🇸🇦"
+  },
+  "SE": {
+   "name": "Sweden",
+   "flag": "🇸🇪"
+  },
+  "SG": {
+   "name": "Singapore",
+   "flag": "🇸🇬"
+  },
+  "TH": {
+   "name": "Thailand",
+   "flag": "🇹🇭"
+  },
+  "TR": {
+   "name": "Türkiye",
+   "flag": "🇹🇷"
+  },
+  "US": {
+   "name": "USA",
+   "flag": "🇺🇸"
+  }
+ },
+ "sources": 47,
+ "items": [
+  {
+   "id": "tudelft-van-effen",
+   "name": "Justus & Louise van Effen Excellence Scholarship",
+   "provider": "TU Delft",
+   "provider_type": "university",
+   "university": {
+    "id": "tudelft",
+    "name": "TU Delft",
+    "website": "https://www.tudelft.nl"
+   },
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-12-01",
+   "deadline_label": "~1 Dec 2027 (est.)",
+   "deadline_tz": "CET",
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-12-01 cycle",
+   "seats": {
+    "count": 16,
+    "label": "16 a year (about 2 per faculty)",
+    "source": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "16 full awards (about 2 per faculty). Results by end of March 2027. The MSc application must also be complete by this deadline."
+  },
+  {
+   "id": "tue-talent",
+   "name": "Eindhoven Talent Scholarship",
+   "provider": "TU Eindhoven",
+   "provider_type": "university",
+   "university": {
+    "id": "tue",
+    "name": "Eindhoven University of Technology",
+    "website": "https://www.tue.nl"
+   },
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": null,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "open",
+   "status_label": "Open",
+   "deadline": "2027-01-01",
+   "deadline_label": "1 Jan 2027",
+   "deadline_tz": "CET",
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For a September 2027 start. Check the official page for amount and eligibility."
+  },
+  {
+   "id": "uva-ams",
+   "name": "Amsterdam Merit Scholarship",
+   "provider": "University of Amsterdam",
+   "provider_type": "university",
+   "university": {
+    "id": "uva",
+    "name": "University of Amsterdam",
+    "website": "https://www.uva.nl"
+   },
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": null,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "NON_EEA"
+   ],
+   "women_only": false,
+   "status": "open",
+   "status_label": "Open",
+   "deadline": "2027-01-15",
+   "deadline_label": "15 Jan 2027",
+   "deadline_tz": "CET",
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "1–4 per faculty (Science has 1 for Sept 2027)",
+    "source": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Deadline varies by faculty, from 15 Jan to 15 Feb 2027. Some awards are close to full."
+  },
+  {
+   "id": "leiden-lexs",
+   "name": "Leiden University Excellence Scholarship (LExS)",
+   "provider": "Leiden University",
+   "provider_type": "university",
+   "university": {
+    "id": "leiden",
+    "name": "Leiden University",
+    "website": "https://www.universiteitleiden.nl"
+   },
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": null,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "NON_EEA"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-02-01",
+   "deadline_label": "~Feb 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 25,
+    "label": "About 25 a year, with over 1,000 applicants",
+    "source": "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.universiteitleiden.nl/en/scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Usually a tuition reduction. A few full awards exist (e.g. a CEU graduate track, deadline 1 Feb 2027)."
+  },
+  {
+   "id": "utrecht-ues",
+   "name": "Utrecht Excellence Scholarship",
+   "provider": "Utrecht University",
+   "provider_type": "university",
+   "university": {
+    "id": "uu",
+    "name": "Utrecht University",
+    "website": "https://www.uu.nl"
+   },
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "NON_EEA"
+   ],
+   "women_only": false,
+   "status": "discontinued",
+   "status_label": "Discontinued",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": false,
+   "official_url": "https://www.uu.nl/en/masters/utrecht-excellence-scholarships",
+   "evidence_quote": "Due to significant budget cuts, the Utrecht Excellence Scholarship (UES) will no longer be offered for programmes starting in the 2026–2027 academic year.",
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Aggregator sites still advertise it. The official page confirms it was cut."
+  },
+  {
+   "id": "nl-scholarship",
+   "name": "NL Scholarship (formerly Holland Scholarship)",
+   "provider": "Dutch Ministry of Education + Dutch universities",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: EUR 5,000 one-time (≈10% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 5000.0,
+    "currency": "EUR",
+    "period": "one_time",
+    "eur": 5000.0
+   },
+   "coverage_pct": 10,
+   "stackable": true,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "NON_EEA"
+   ],
+   "women_only": false,
+   "status": "open",
+   "status_label": "Open",
+   "deadline": "2027-02-01",
+   "deadline_label": "1 Feb 2027",
+   "deadline_tz": "CET",
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": 2112,
+    "label": "2,112 a year across 47 Dutch institutions",
+    "source": "https://www.nuffic.nl/en/nl-scholarship",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": "https://studyinholland.nl/finances/holland-scholarship",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Open now for 2027-28. Each university sets its own deadline. Research universities mostly use 1 Feb 2027 (e.g. VU, Groningen), universities of applied sciences mostly 1 May 2027."
+  },
+  {
+   "id": "orange-tulip",
+   "name": "Orange Tulip Scholarship",
+   "provider": "Nuffic Neso + Dutch institutions",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": null,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "disputed",
+   "status_label": "Disputed",
+   "deadline": "2027-04-01",
+   "deadline_label": "~1 Apr 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": null,
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Sources conflict. Some say it was discontinued in 2024, others list 1 Apr 2027 deadlines at Fontys, Hanze, IHS, ISS and Wittenborg."
+  },
+  {
+   "id": "maastricht-nlhp",
+   "name": "NL-High Potential Scholarship",
+   "provider": "Maastricht University",
+   "provider_type": "university",
+   "university": {
+    "id": "maastricht",
+    "name": "Maastricht University",
+    "website": "https://www.maastrichtuniversity.nl"
+   },
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "NON_EEA"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-02-01",
+   "deadline_label": "~Feb 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Full tuition and living allowance (verify on the official page)."
+  },
+  {
+   "id": "rug-eric-bleumink",
+   "name": "Eric Bleumink Fund",
+   "provider": "University of Groningen",
+   "provider_type": "university",
+   "university": {
+    "id": "rug",
+    "name": "University of Groningen",
+    "website": "https://www.rug.nl"
+   },
+   "host_countries": [
+    "NL"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-02-01",
+   "deadline_label": "~Feb 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 4,
+    "label": "At most 4 a year",
+    "source": "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.rug.nl/education/scholarships/eric-bleumink-fund",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For students from developing countries. You must be admitted to a Groningen Master's first."
+  },
+  {
+   "id": "erasmus-mundus",
+   "name": "Erasmus Mundus Joint Masters scholarships",
+   "provider": "European Commission (EACEA)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "EU"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-15",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2026-10-01",
+   "opens_label": "~Oct 2026 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 2500,
+    "label": "About 2,000–3,000 a year across ~218 programmes",
+    "source": "https://globaladmissions.com/scholarship/erasmus-mundus-scholarship",
+    "unofficial": true,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Over 100 programmes, each with its own deadline (mostly Oct–Jan). You study in 2–3 European countries, often including the Netherlands."
+  },
+  {
+   "id": "us-funded-phd",
+   "name": "Funded PhD (research/teaching assistantship)",
+   "provider": "US research universities",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "US"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "salaried",
+   "funding_label": "Salaried (paid position)",
+   "money": "Salaried (paid position)",
+   "covers": {
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2026-12-15",
+   "deadline_label": "~Dec 2026 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Set by each department",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Most STEM and social-science PhDs waive tuition and pay a stipend. Department deadlines are mostly 1 Dec – 15 Jan."
+  },
+  {
+   "id": "us-need-blind-ug",
+   "name": "Need-based full aid (need-blind for international students)",
+   "provider": "Harvard, Yale, Princeton, MIT, Amherst, Dartmouth, Bowdoin",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "US"
+   ],
+   "levels": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-01",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2026-08-01",
+   "opens_label": "~Aug 2026 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "No fixed number: aid covers every admitted student's need",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Meets 100% of demonstrated need, up to the full cost of attendance. Early round ~1 Nov, Regular round ~1 Jan. Policies change, so check each financial-aid page."
+  },
+  {
+   "id": "knight-hennessy",
+   "name": "Knight-Hennessy Scholars",
+   "provider": "Stanford University",
+   "provider_type": "university",
+   "university": {
+    "id": "stanford",
+    "name": "Stanford University",
+    "website": "https://www.stanford.edu"
+   },
+   "host_countries": [
+    "US"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-10-08",
+   "deadline_label": "~Oct 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-10-08 cycle",
+   "seats": {
+    "count": 100,
+    "label": "Up to 100 a year",
+    "source": "https://knight-hennessy.stanford.edu/admission/before-you-apply/why-khs",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://knight-hennessy.stanford.edu/admission",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Covers any Stanford graduate degree. The deadline is usually early October."
+  },
+  {
+   "id": "fulbright-foreign",
+   "name": "Fulbright Foreign Student Program",
+   "provider": "US Department of State (via national Fulbright commissions)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "US"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": "J-1 visa with a 2-year home-country residency requirement",
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": 4000,
+    "label": "About 4,000 a year, across 160+ countries",
+    "source": "https://foreign.fulbrightonline.org/about/foreign-student-program",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://foreign.fulbrightonline.org/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Each country's Fulbright commission or US embassy runs its own timeline (roughly Feb–Oct)."
+  },
+  {
+   "id": "aauw-international",
+   "name": "AAUW International Fellowships",
+   "provider": "American Association of University Women",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "US"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: USD 20,000 one-time (≈18% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 20000.0,
+    "currency": "USD",
+    "period": "one_time",
+    "eur": 18400.0
+   },
+   "coverage_pct": 18,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": true,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-11-15",
+   "deadline_label": "~Nov 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-11-15 cycle",
+   "seats": null,
+   "remind": false,
+   "official_url": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "US$20k–50k for women who are not US citizens. The current cycle requires a course start by 15 Sep 2027."
+  },
+  {
+   "id": "peo-ips",
+   "name": "P.E.O. International Peace Scholarship",
+   "provider": "P.E.O. Sisterhood",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "US",
+    "CA"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: USD 12,500/yr (≈17% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 12500.0,
+    "currency": "USD",
+    "period": "per_year",
+    "eur": 11500.0
+   },
+   "coverage_pct": 17,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": true,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": false,
+   "official_url": "https://www.peointernational.org/about-peo-international-peace-scholarship-ips",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Need-based, for women from outside the USA and Canada."
+  },
+  {
+   "id": "chevening",
+   "name": "Chevening Scholarships",
+   "provider": "UK Foreign, Commonwealth & Development Office",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": "Must return to your home country for 2 years after the award",
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-11-04",
+   "deadline_label": "~Nov 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-08-05",
+   "opens_label": "~Aug 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-11-04 cycle",
+   "seats": {
+    "count": 1000,
+    "label": "More than 1,000 a year",
+    "source": "https://study-uk.britishcouncil.org/scholarships-funding/chevening-scholarships",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.chevening.org/scholarships/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Requires 2 years of work experience. Applications usually open in August and close in early November."
+  },
+  {
+   "id": "commonwealth-masters",
+   "name": "Commonwealth Master's and PhD Scholarships",
+   "provider": "Commonwealth Scholarship Commission in the UK",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "COMMONWEALTH"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-10-15",
+   "deadline_label": "~Oct 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-10-15 cycle",
+   "seats": {
+    "count": 800,
+    "label": "About 800 a year across all CSC schemes",
+    "source": "https://cscuk.fcdo.gov.uk/apply",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://cscuk.fcdo.gov.uk/scholarships/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For low- and middle-income Commonwealth countries. Usually you apply through a national nominating agency."
+  },
+  {
+   "id": "gates-cambridge",
+   "name": "Gates Cambridge Scholarship",
+   "provider": "Gates Cambridge Trust",
+   "provider_type": "ngo_foundation",
+   "university": {
+    "id": "cambridge",
+    "name": "University of Cambridge",
+    "website": "https://www.cam.ac.uk"
+   },
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "closing_soon",
+   "status_label": "Closing soon",
+   "deadline": "2026-12-08",
+   "deadline_label": "8 Dec 2026",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": 75,
+    "label": "About 75 a year",
+    "source": "https://student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.gatescambridge.org/",
+   "evidence_quote": "Deadline: 14 Oct/8 Dec 2026/6 Jan 2027 (annual)",
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Not for UK citizens. You apply through your Cambridge course application, and the deadline (8 Dec 2026 or 6 Jan 2027) depends on the course."
+  },
+  {
+   "id": "clarendon",
+   "name": "Clarendon Scholarships",
+   "provider": "University of Oxford",
+   "provider_type": "university",
+   "university": {
+    "id": "oxford",
+    "name": "University of Oxford",
+    "website": "https://www.ox.ac.uk"
+   },
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-08",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 200,
+    "label": "Over 200 new a year (230+ in 2025/26)",
+    "source": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/about/purpose",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.ox.ac.uk/clarendon",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "No separate application. You're considered automatically if you apply to an eligible Oxford course by the December/January deadline."
+  },
+  {
+   "id": "rhodes",
+   "name": "Rhodes Scholarship",
+   "provider": "Rhodes Trust",
+   "provider_type": "ngo_foundation",
+   "university": {
+    "id": "oxford",
+    "name": "University of Oxford",
+    "website": "https://www.ox.ac.uk"
+   },
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-10-01",
+   "deadline_label": "~Oct 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-10-01 cycle",
+   "seats": {
+    "count": 100,
+    "label": "Over 100 a year (32 from the USA)",
+    "source": "https://www.rhodeshouse.ox.ac.uk/scholarships/key-facts-about-the-rhodes-scholarship/",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Each country constituency has its own window (roughly Jun–Oct)."
+  },
+  {
+   "id": "great-scholarships",
+   "name": "GREAT Scholarships",
+   "provider": "British Council + UK universities",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: GBP 10,000 one-time (≈17% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 10000.0,
+    "currency": "GBP",
+    "period": "one_time",
+    "eur": 11700.0
+   },
+   "coverage_pct": 17,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-05-01",
+   "deadline_label": "~May 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-01-15",
+   "opens_label": "~Jan 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 140,
+    "label": "140+ awards from 60+ universities",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "140+ awards from 60+ universities for listed countries (e.g. India, Malaysia, Indonesia, Pakistan, Bangladesh, Egypt, Nigeria, Mexico, Vietnam). Each university sets its own deadline."
+  },
+  {
+   "id": "reach-oxford",
+   "name": "Reach Oxford Scholarship",
+   "provider": "University of Oxford",
+   "provider_type": "university",
+   "university": {
+    "id": "oxford",
+    "name": "University of Oxford",
+    "website": "https://www.ox.ac.uk"
+   },
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": 3,
+    "label": "About 2–3 a year",
+    "source": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+    "unofficial": true,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-support/reach-oxford-scholarship",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For students from low-income countries who can't study in their own country."
+  },
+  {
+   "id": "uk-phd-studentships",
+   "name": "UKRI and university-funded PhD studentships",
+   "provider": "UK Research and Innovation + UK universities",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "Thousands; each programme caps international places",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.findaphd.com/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "International students are now eligible, but there's a cap on how many go to them. Rolling, with a peak from Nov to Feb."
+  },
+  {
+   "id": "wellcome-phd",
+   "name": "Wellcome Trust PhD programmes",
+   "provider": "Wellcome Trust",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "health",
+    "biomedical",
+    "biology",
+    "medicine"
+   ],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2026-12-01",
+   "deadline_label": "~Dec 2026 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Set by each programme",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://wellcome.org/grant-funding/schemes/phd-programmes-clinicians-and-scientists",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Each programme sets its own deadline (roughly Nov–Jan)."
+  },
+  {
+   "id": "singa",
+   "name": "Singapore International Graduate Award (SINGA)",
+   "provider": "A*STAR, NUS, NTU, SUTD",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "SG"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-12-01",
+   "deadline_label": "~1 Dec 2027 (est.)",
+   "deadline_tz": "SGT",
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-12-01 cycle",
+   "seats": {
+    "count": 240,
+    "label": "About 240 a year (A*STAR doesn't publish a number)",
+    "source": "https://scholars4dev.com/13831/singapore-international-graduate-award",
+    "unofficial": true,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.a-star.edu.sg/scholarships/home/scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Deadline for the August 2027 intake. A second round closes 1 June (January intake). No bond."
+  },
+  {
+   "id": "moe-tuition-grant",
+   "name": "MOE Tuition Grant",
+   "provider": "Singapore Ministry of Education",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "SG"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: from 50% of tuition (≈35% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 50.0,
+    "currency": "EUR",
+    "period": "pct_tuition",
+    "eur": null
+   },
+   "coverage_pct": 35,
+   "stackable": null,
+   "strings_attached": "Must work in Singapore for 3 years after graduating",
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "No fixed cap: granted to eligible students who sign the bond",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Large tuition subsidy, often well over half the fee. You apply after receiving your offer."
+  },
+  {
+   "id": "asean-ug",
+   "name": "ASEAN Undergraduate Scholarship",
+   "provider": "NUS / NTU / SMU / SUTD",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "SG"
+   ],
+   "levels": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ASEAN"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-03-01",
+   "deadline_label": "~Mar 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": null,
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For ASEAN nationals only. Usually considered together with the undergraduate admission application."
+  },
+  {
+   "id": "sg-research-scholarship",
+   "name": "NUS / NTU Research Scholarship",
+   "provider": "NUS, NTU",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "SG"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-15",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Set by each department",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Each department sets its own deadline (roughly Nov–Jan for August intake)."
+  },
+  {
+   "id": "mext-embassy",
+   "name": "MEXT Japanese Government Scholarship (Embassy recommendation)",
+   "provider": "Government of Japan (MEXT)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "JP"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "flights": true,
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-05-15",
+   "deadline_label": "~May 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-04-01",
+   "opens_label": "~Apr 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Quota set per country by the Japanese embassy",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Run by the Japanese embassy in your country, and timing varies by country (roughly Apr–Jun). Your embassy's page is the official source."
+  },
+  {
+   "id": "mext-university",
+   "name": "MEXT Scholarship (University recommendation)",
+   "provider": "Japanese universities (e.g. UTokyo, Kyoto)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "JP"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "Each university nominates its own candidates",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Each university nominates its own candidates (UTokyo has been around October). Check the international admissions page of each university."
+  },
+  {
+   "id": "jasso-honors",
+   "name": "JASSO Monbukagakusho Honors Scholarship",
+   "provider": "JASSO",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "JP"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: JPY 48,000/month (≈20% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 48000.0,
+    "currency": "JPY",
+    "period": "per_month",
+    "eur": 297.6
+   },
+   "coverage_pct": 20,
+   "stackable": true,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": false,
+   "official_url": "https://www.jasso.go.jp/en/study_j/scholarships/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For self-funded international students. You apply through your university."
+  },
+  {
+   "id": "jp-tuition-waiver",
+   "name": "Japanese national university tuition waivers",
+   "provider": "Japanese national universities",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "JP"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: from 50% of tuition (≈16% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 50.0,
+    "currency": "EUR",
+    "period": "pct_tuition",
+    "eur": null
+   },
+   "coverage_pct": 16,
+   "stackable": true,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "No fixed number; decided each semester",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Waivers of 30%, 50% or 100%, applied for each semester. Common at UTokyo, Kyoto, Tohoku and others."
+  },
+  {
+   "id": "adb-jsp",
+   "name": "ADB-Japan Scholarship Program",
+   "provider": "Asian Development Bank",
+   "provider_type": "multilateral",
+   "university": null,
+   "host_countries": [
+    "JP"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For ADB developing member countries. Only at specific partner universities."
+  },
+  {
+   "id": "mis",
+   "name": "Malaysia International Scholarship (MIS)",
+   "provider": "Malaysian Ministry of Higher Education",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "MY"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-04-03",
+   "deadline_label": "~Apr 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-03-04",
+   "opens_label": "~Mar 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Not published",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://biasiswa.mohe.gov.my/INTER/index.php",
+   "evidence_quote": "The application for the 2026/2027 academic year is now closed.",
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Predicted from the 2026 cycle (4 Mar – 3 Apr 2026). Next call expected around Mar 2027."
+  },
+  {
+   "id": "my-gra",
+   "name": "Graduate Research Assistantships (UM / UTM / UPM)",
+   "provider": "Malaysian public universities",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "MY"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "Depends on supervisors' research grants",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Tuition waiver plus a monthly stipend, usually tied to a supervisor's grant. Rolling."
+  },
+  {
+   "id": "my-private-merit",
+   "name": "Private university merit scholarships (Taylor's, UCSI, Monash MY, Nottingham MY, Sunway)",
+   "provider": "Malaysian private universities",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "MY"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: from 25% of tuition (≈12% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 25.0,
+    "currency": "EUR",
+    "period": "pct_tuition",
+    "eur": null
+   },
+   "coverage_pct": 12,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "25–100% of tuition, decided with admission."
+  },
+  {
+   "id": "mbzuai",
+   "name": "MBZUAI fully funded MSc / PhD",
+   "provider": "MBZUAI",
+   "provider_type": "university",
+   "university": {
+    "id": "mbzuai",
+    "name": "MBZUAI",
+    "website": "https://mbzuai.ac.ae"
+   },
+   "host_countries": [
+    "AE"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [
+    "ai",
+    "artificial intelligence",
+    "machine learning",
+    "computer vision",
+    "nlp",
+    "natural language processing",
+    "robotics",
+    "computer science"
+   ],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "housing": true,
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-15",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Funding comes with admission",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "AI fields only. Admission and funding are decided together. Main round roughly Dec–Mar."
+  },
+  {
+   "id": "khalifa",
+   "name": "Khalifa University graduate scholarship",
+   "provider": "Khalifa University",
+   "provider_type": "university",
+   "university": {
+    "id": "ku",
+    "name": "Khalifa University",
+    "website": "https://www.ku.ac.ae"
+   },
+   "host_countries": [
+    "AE"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "Funding comes with admission",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.ku.ac.ae/scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "No separate scholarship form. You're considered when you apply for admission."
+  },
+  {
+   "id": "nyuad-aid",
+   "name": "NYU Abu Dhabi need-based financial aid",
+   "provider": "NYU Abu Dhabi",
+   "provider_type": "university",
+   "university": {
+    "id": "nyuad",
+    "name": "NYU Abu Dhabi",
+    "website": "https://nyuad.nyu.edu"
+   },
+   "host_countries": [
+    "AE"
+   ],
+   "levels": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-05",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "No fixed number: need-based aid for admitted students",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid.html",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Need-based and can cover the full cost. Early rounds ~Nov, Regular ~Jan."
+  },
+  {
+   "id": "uaeu-ga",
+   "name": "UAEU Graduate Assistantships",
+   "provider": "UAE University",
+   "provider_type": "university",
+   "university": {
+    "id": "uaeu",
+    "name": "UAE University",
+    "website": "https://www.uaeu.ac.ae"
+   },
+   "host_countries": [
+    "AE"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Tuition plus a stipend, for each intake."
+  },
+  {
+   "id": "dubai-merit",
+   "name": "Dubai campus merit scholarships (AUD, Univ. of Dubai, Heriot-Watt, Middlesex, BITS Dubai, AUS)",
+   "provider": "Dubai / Sharjah universities",
+   "provider_type": "university",
+   "university": null,
+   "host_countries": [
+    "AE"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: from 25% of tuition (≈14% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 25.0,
+    "currency": "EUR",
+    "period": "pct_tuition",
+    "eur": null
+   },
+   "coverage_pct": 14,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "10–100% merit or need-based awards. This is the main funding route in Dubai itself."
+  },
+  {
+   "id": "al-ghurair",
+   "name": "Al Ghurair Foundation scholarships",
+   "provider": "Al Ghurair Foundation",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "AE",
+    "ANY"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ARAB"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.alghurairfoundation.org/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For Arab youth and UAE residents."
+  },
+  {
+   "id": "daad-study",
+   "name": "DAAD Study Scholarships (e.g. STEM, EPOS)",
+   "provider": "DAAD",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "DE"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-08-31",
+   "deadline_label": "~31 Aug 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-08-31 cycle",
+   "seats": {
+    "count": null,
+    "label": "Set by each DAAD programme",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
+   "evidence_quote": "31.08.2026 Selection in February 2027 Start of funding in October 2027",
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Many programmes, each with its own deadline. Most German public universities charge no tuition."
+  },
+  {
+   "id": "si-global-professionals",
+   "name": "Swedish Institute Scholarships for Global Professionals",
+   "provider": "Swedish Institute",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "SE"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "open",
+   "status_label": "Open",
+   "deadline": "2027-01-15",
+   "deadline_label": "15 Jan 2027",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": 232,
+    "label": "232 awarded for 2026/27",
+    "source": "https://si.se/en/232-international-students-receive-the-si-scholarships",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Apply for your Master's programme by 15 Jan 2027. The SI scholarship round follows in about February."
+  },
+  {
+   "id": "swiss-gov-excellence",
+   "name": "Swiss Government Excellence Scholarships",
+   "provider": "Swiss Confederation (SERI)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "CH"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2026-12-01",
+   "deadline_label": "~Dec 2026 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 225,
+    "label": "200–250 places a year (new and ongoing)",
+    "source": "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Deadline depends on your country (roughly Sep–Dec)."
+  },
+  {
+   "id": "eth-esop",
+   "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+   "provider": "ETH Zurich",
+   "provider_type": "university",
+   "university": {
+    "id": "ethz",
+    "name": "ETH Zurich",
+    "website": "https://ethz.ch"
+   },
+   "host_countries": [
+    "CH"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2026-12-15",
+   "deadline_label": "~Dec 2026 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 60,
+    "label": "About 60 for 2027/28",
+    "source": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "eiffel",
+   "name": "Eiffel Excellence Scholarship",
+   "provider": "Campus France",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "FR"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-08",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 470,
+    "label": "About 400 Master's + 70 PhD a year",
+    "source": "https://globaladmissions.com/scholarship/eiffel-scholarship",
+    "unofficial": true,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "The French university nominates you. Ask the admissions office before its internal deadline."
+  },
+  {
+   "id": "stipendium-hungaricum",
+   "name": "Stipendium Hungaricum",
+   "provider": "Tempus Public Foundation (Hungary)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "HU"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-15",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2026-11-01",
+   "opens_label": "~Nov 2026 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 5000,
+    "label": "About 5,000 a year across ~80 partner countries",
+    "source": "https://www.visagrad.com/blog/stipendium-hungaricum-2027-guide",
+    "unofficial": true,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://stipendiumhungaricum.hu/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "turkiye-burslari",
+   "name": "Türkiye Burslari",
+   "provider": "Government of Türkiye",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "TR"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-02-20",
+   "deadline_label": "~Feb 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-01-10",
+   "opens_label": "~Jan 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 5000,
+    "label": "About 4,000–5,000 a year, from ~200,000 applicants",
+    "source": "https://taktikedu.com/en/guides/turkiye-burslari-scholarship-2027",
+    "unofficial": true,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.turkiyeburslari.gov.tr/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "gks-graduate",
+   "name": "Global Korea Scholarship (Graduate)",
+   "provider": "Korean Government (NIIED)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "KR"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-03-01",
+   "deadline_label": "~Mar 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 2000,
+    "label": "2,000 in 2026 (incl. the R&D track)",
+    "source": "https://www.koreajoongangdaily.com/korea/graduate-global-korea-scholarship-quota-to-increase-in-2026-with-more-emphasis-on-rd/12073320",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.studyinkorea.go.kr/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "gks-undergraduate",
+   "name": "Global Korea Scholarship (Undergraduate)",
+   "provider": "Korean Government (NIIED)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "KR"
+   ],
+   "levels": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-10-01",
+   "deadline_label": "~Oct 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-10-01 cycle",
+   "seats": null,
+   "remind": false,
+   "official_url": "https://www.studyinkorea.go.kr/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "csc-china",
+   "name": "Chinese Government Scholarship (CSC)",
+   "provider": "China Scholarship Council",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "CN"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-03-01",
+   "deadline_label": "~Mar 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Thousands; quota set per country",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.campuschina.org/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "schwarzman",
+   "name": "Schwarzman Scholars",
+   "provider": "Schwarzman Scholars (Tsinghua University)",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "CN"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-09-15",
+   "deadline_label": "~Sep 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-09-15 cycle",
+   "seats": {
+    "count": 150,
+    "label": "150 for the class of 2026–27, from 5,800 applicants",
+    "source": "https://schwarzmanscholars.org/events-and-news/schwarzman-scholars-announces-its-eleventh-cohort-the-class-of-2026-2027",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.schwarzmanscholars.org/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "hkpfs",
+   "name": "Hong Kong PhD Fellowship Scheme (HKPFS)",
+   "provider": "Research Grants Council, Hong Kong",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "HK"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-12-01",
+   "deadline_label": "~1 Dec 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-12-01 cycle",
+   "seats": {
+    "count": 400,
+    "label": "400 for 2027/28",
+    "source": "https://cerg1.ugc.edu.hk/hkpfs",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Usually closes 1 December. Confirm on the official page."
+  },
+  {
+   "id": "kaust-fellowship",
+   "name": "KAUST Fellowship",
+   "provider": "KAUST",
+   "provider_type": "university",
+   "university": {
+    "id": "kaust",
+    "name": "KAUST",
+    "website": "https://www.kaust.edu.sa"
+   },
+   "host_countries": [
+    "SA"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "housing": true,
+    "stipend": true,
+    "tuition": true
+   },
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-15",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Funding comes with admission",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.kaust.edu.sa/en/study",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Admission and funding are decided together, in rounds (roughly Dec–Jan)."
+  },
+  {
+   "id": "goi-ies",
+   "name": "Government of Ireland International Education Scholarship",
+   "provider": "Higher Education Authority (Ireland)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "IE"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {
+    "stipend": true,
+    "tuition": true
+   },
+   "award": {
+    "amount": 10000.0,
+    "currency": "EUR",
+    "period": "one_time",
+    "eur": 10000.0
+   },
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "NON_EEA"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-03-15",
+   "deadline_label": "~Mar 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 60,
+    "label": "60 a year",
+    "source": "https://www.tcd.ie/study/international/scholarships/postgraduate/goi/",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://hea.ie/policy/internationalisation/goi-ies/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "€10,000 stipend plus a full tuition waiver for one year."
+  },
+  {
+   "id": "deutschlandstipendium",
+   "name": "Deutschlandstipendium",
+   "provider": "German universities + federal government",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "DE"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: EUR 300/month (≈28% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 300.0,
+    "currency": "EUR",
+    "period": "per_month",
+    "eur": 300.0
+   },
+   "coverage_pct": 28,
+   "stackable": true,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "Set by each university",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.deutschlandstipendium.de/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Each university runs its own call."
+  },
+  {
+   "id": "italy-dsu",
+   "name": "Italian regional DSU grants (ER.GO, DSU Lazio, EDISU Piemonte...)",
+   "provider": "Italian regional agencies",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "IT"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: EUR 7,000/yr (≈52% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 7000.0,
+    "currency": "EUR",
+    "period": "per_year",
+    "eur": 7000.0
+   },
+   "coverage_pct": 52,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-08-31",
+   "deadline_label": "~Aug 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": null,
+    "label": "Need-based; regional quotas",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Need-based, and can include a tuition waiver and housing. In practice it can come close to full funding."
+  },
+  {
+   "id": "australia-awards",
+   "name": "Australia Awards Scholarships",
+   "provider": "Australian Government (DFAT)",
+   "provider_type": "government",
+   "university": null,
+   "host_countries": [
+    "AU"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": "Must return home for 2 years after studying",
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-04-30",
+   "deadline_label": "~Apr 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-02-01",
+   "opens_label": "~Feb 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "lester-pearson",
+   "name": "Lester B. Pearson International Scholarship",
+   "provider": "University of Toronto",
+   "provider_type": "university",
+   "university": {
+    "id": "utoronto",
+    "name": "University of Toronto",
+    "website": "https://www.utoronto.ca"
+   },
+   "host_countries": [
+    "CA"
+   ],
+   "levels": [
+    "bachelor"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-15",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 37,
+    "label": "About 37 a year",
+    "source": "https://future.utoronto.ca/pearson-scholarships",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": "https://future.utoronto.ca/pearson/about/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Your school nominates you, usually in November, before the January application."
+  },
+  {
+   "id": "rotary-peace",
+   "name": "Rotary Peace Fellowship",
+   "provider": "Rotary Foundation",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "US",
+    "GB",
+    "SE",
+    "JP",
+    "TH",
+    "ANY"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [
+    "peace",
+    "conflict",
+    "development",
+    "international relations"
+   ],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-05-15",
+   "deadline_label": "~May 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-02-01",
+   "opens_label": "~Feb 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 130,
+    "label": "Up to 130 a year (50 Master's, 80 certificate)",
+    "source": "https://my.rotary.org/es/Node/872",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.rotary.org/en/get-involved/our-programs/peace-fellowships",
+   "evidence_quote": "The 2027-28 Rotary Peace Fellowship application is now closed.",
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "The 2028-29 round should open around Feb 2027. Requires peace or development work experience. Study is at Rotary Peace Centres (Duke-UNC, Bradford, Uppsala, ICU Tokyo, Chulalongkorn)."
+  },
+  {
+   "id": "rotary-global-grant",
+   "name": "Rotary Global Grant Scholarship",
+   "provider": "Rotary Foundation (via local clubs)",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: USD 30,000 one-time (≈68% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 30000.0,
+    "currency": "USD",
+    "period": "one_time",
+    "eur": 27600.0
+   },
+   "coverage_pct": 68,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "Set by each Rotary district",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Apply through the Rotary club where you live, 6–12 months before your course starts. Limited to cause areas (health, education, environment, peace, water, economic development)."
+  },
+  {
+   "id": "jj-wbgsp",
+   "name": "Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP)",
+   "provider": "World Bank",
+   "provider_type": "multilateral",
+   "university": null,
+   "host_countries": [
+    "US",
+    "GB",
+    "JP",
+    "NL",
+    "ANY"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [
+    "development",
+    "economics",
+    "public policy",
+    "environment"
+   ],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-05-15",
+   "deadline_label": "~May 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": "2027-02-01",
+   "opens_label": "~Feb 2027 (est.)",
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.worldbank.org/en/programs/scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Requires development work experience. Only at partner Master's programmes."
+  },
+  {
+   "id": "opec-fund",
+   "name": "OPEC Fund Scholarship Award",
+   "provider": "OPEC Fund for International Development",
+   "provider_type": "multilateral",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://opecfund.org/what-we-do/special-initiatives/scholarship",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For developing countries that aren't OPEC members. Covers tuition, living costs and travel."
+  },
+  {
+   "id": "isdb",
+   "name": "Islamic Development Bank Scholarships",
+   "provider": "Islamic Development Bank",
+   "provider_type": "multilateral",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "bachelor",
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "LISTED"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.isdb.org/scholarships",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For IsDB member countries and Muslim communities in non-member countries."
+  },
+  {
+   "id": "mastercard-scholars",
+   "name": "Mastercard Foundation Scholars Program",
+   "provider": "Mastercard Foundation",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "bachelor",
+    "master"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "AFRICA"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "Set by each partner university",
+    "source": null,
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Each partner university (e.g. Sciences Po, Toronto, Edinburgh, Univ. of Rwanda) runs its own deadline."
+  },
+  {
+   "id": "aga-khan",
+   "name": "Aga Khan Foundation International Scholarship",
+   "provider": "Aga Khan Foundation",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "loan",
+   "funding_label": "Loan",
+   "money": "Loan: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 0,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-03-31",
+   "deadline_label": "~Mar 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": null,
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "50% grant and 50% loan, so it's marked as a loan."
+  },
+  {
+   "id": "boell",
+   "name": "Heinrich Böll Foundation Scholarship",
+   "provider": "Heinrich Böll Stiftung",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "DE"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-03-01",
+   "deadline_label": "1 Mar 2027",
+   "deadline_tz": null,
+   "opens_on": "2027-01-15",
+   "opens_label": "15 Jan 2027",
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.boell.de/en/scholarships",
+   "evidence_quote": "Spring 2027: 15 January 2027 until 1 March 2027",
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "For students at German universities. A second round runs 15 Jul – 1 Sep 2027. Selection also weighs civic engagement."
+  },
+  {
+   "id": "kas",
+   "name": "Konrad Adenauer Foundation Scholarship",
+   "provider": "Konrad-Adenauer-Stiftung",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "DE"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.kas.de/en/web/begabtenfoerderung-und-kultur/international-students",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "fes",
+   "name": "Friedrich Ebert Foundation Scholarship",
+   "provider": "Friedrich-Ebert-Stiftung",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "DE"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": "https://www.fes.de/studienfoerderung",
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "inlaks",
+   "name": "Inlaks Shivdasani Foundation Scholarship",
+   "provider": "Inlaks Shivdasani Foundation",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "US",
+    "GB",
+    "EU"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": {
+    "amount": 100000.0,
+    "currency": "USD",
+    "period": "one_time",
+    "eur": 92000.0
+   },
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "IN"
+   ],
+   "women_only": false,
+   "status": "upcoming",
+   "status_label": "Opens soon",
+   "deadline": "2027-03-31",
+   "deadline_label": "31 Mar 2027",
+   "deadline_tz": null,
+   "opens_on": "2027-02-15",
+   "opens_label": "15 Feb 2027",
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": {
+    "count": null,
+    "label": "No fixed number published",
+    "source": "https://inlaksfoundation.org/about",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": "https://www.inlaksfoundation.org/",
+   "evidence_quote": "will open in mid-February 2027, and close on 31st March 2027",
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Indian nationals only. The main round is closed for 2027. These dates are for the King's College London PhD track."
+  },
+  {
+   "id": "felix",
+   "name": "Felix Scholarships",
+   "provider": "Felix Trust (Oxford, Reading, SOAS)",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "full",
+   "funding_label": "Fully funded",
+   "money": "Fully funded",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 100,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "IN",
+    "DEVELOPING"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-01-15",
+   "deadline_label": "~Jan 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": {
+    "count": 20,
+    "label": "About 20 a year (Oxford up to 7, Reading up to 5, SOAS)",
+    "source": "https://felixscholarship.org/about",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": "Need-based. Each university sets its own deadline."
+  },
+  {
+   "id": "charles-wallace",
+   "name": "Charles Wallace India Trust awards",
+   "provider": "Charles Wallace India Trust",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "GB"
+   ],
+   "levels": [
+    "master"
+   ],
+   "fields": [
+    "arts",
+    "heritage",
+    "humanities",
+    "conservation"
+   ],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": null,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "IN"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": true,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "jn-tata",
+   "name": "J.N. Tata Endowment loan scholarship",
+   "provider": "J.N. Tata Endowment",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "loan",
+   "funding_label": "Loan",
+   "money": "Loan: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 0,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "IN"
+   ],
+   "women_only": false,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-03-15",
+   "deadline_label": "~Mar 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "typical yearly window (research, Nov 2026)",
+   "seats": null,
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "kc-mahindra",
+   "name": "K.C. Mahindra Scholarship for Post-Graduate Studies Abroad",
+   "provider": "K.C. Mahindra Education Trust",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "loan",
+   "funding_label": "Loan",
+   "money": "Loan: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 0,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "IN"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "narotam-sekhsaria",
+   "name": "Narotam Sekhsaria Postgraduate Scholarship",
+   "provider": "Narotam Sekhsaria Foundation",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "master",
+    "phd"
+   ],
+   "fields": [],
+   "funding_type": "loan",
+   "funding_label": "Loan",
+   "money": "Loan: amount not stated",
+   "covers": {},
+   "award": null,
+   "coverage_pct": 0,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "IN"
+   ],
+   "women_only": false,
+   "status": "rolling",
+   "status_label": "Rolling / per intake",
+   "deadline": null,
+   "deadline_label": "dates not announced",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "day",
+   "is_estimate": false,
+   "estimate_basis": null,
+   "seats": null,
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  },
+  {
+   "id": "zonta-amelia-earhart",
+   "name": "Zonta Amelia Earhart Fellowship",
+   "provider": "Zonta International",
+   "provider_type": "ngo_foundation",
+   "university": null,
+   "host_countries": [
+    "ANY"
+   ],
+   "levels": [
+    "phd"
+   ],
+   "fields": [
+    "aerospace",
+    "engineering",
+    "space"
+   ],
+   "funding_type": "partial",
+   "funding_label": "Partial",
+   "money": "Partial: USD 10,000 one-time (≈10% of costs)",
+   "covers": {},
+   "award": {
+    "amount": 10000.0,
+    "currency": "USD",
+    "period": "one_time",
+    "eur": 9200.0
+   },
+   "coverage_pct": 10,
+   "stackable": null,
+   "strings_attached": null,
+   "eligible_nationalities": [
+    "ALL"
+   ],
+   "women_only": true,
+   "status": "expected",
+   "status_label": "Expected",
+   "deadline": "2027-11-15",
+   "deadline_label": "~Nov 2027 (est.)",
+   "deadline_tz": null,
+   "opens_on": null,
+   "opens_label": null,
+   "date_precision": "month",
+   "is_estimate": true,
+   "estimate_basis": "rolled forward from the 2026-11-15 cycle",
+   "seats": {
+    "count": 30,
+    "label": "Up to 30 a year",
+    "source": "https://zonta.org/aefellowship",
+    "unofficial": false,
+    "quote": null
+   },
+   "remind": false,
+   "official_url": null,
+   "evidence_quote": null,
+   "source_tier": "seed",
+   "last_verified": null,
+   "conflict_note": null,
+   "notes": null
+  }
+ ],
+ "universities": [
+  {
+   "id": "ku",
+   "name": "Khalifa University",
+   "country": "AE",
+   "city": "Abu Dhabi",
+   "rank": 1,
+   "website": "https://www.ku.ac.ae",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "mbzuai",
+   "name": "MBZUAI",
+   "country": "AE",
+   "city": "Abu Dhabi",
+   "rank": 2,
+   "website": "https://mbzuai.ac.ae",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "nyuad",
+   "name": "NYU Abu Dhabi",
+   "country": "AE",
+   "city": "Abu Dhabi",
+   "rank": 3,
+   "website": "https://nyuad.nyu.edu",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "uaeu",
+   "name": "UAE University",
+   "country": "AE",
+   "city": "Al Ain",
+   "rank": 4,
+   "website": "https://www.uaeu.ac.ae",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "aus",
+   "name": "American University of Sharjah",
+   "country": "AE",
+   "city": "Sharjah",
+   "rank": 5,
+   "website": "https://www.aus.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "sharjah",
+   "name": "University of Sharjah",
+   "country": "AE",
+   "city": "Sharjah",
+   "rank": 6,
+   "website": "https://www.sharjah.ac.ae",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "aud",
+   "name": "American University in Dubai",
+   "country": "AE",
+   "city": "Dubai",
+   "rank": 7,
+   "website": "https://www.aud.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "udubai",
+   "name": "University of Dubai",
+   "country": "AE",
+   "city": "Dubai",
+   "rank": 8,
+   "website": "https://ud.ac.ae",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "hw-dubai",
+   "name": "Heriot-Watt University Dubai",
+   "country": "AE",
+   "city": "Dubai",
+   "rank": 9,
+   "website": "https://www.hw.ac.uk/dubai",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "mdx-dubai",
+   "name": "Middlesex University Dubai",
+   "country": "AE",
+   "city": "Dubai",
+   "rank": 10,
+   "website": "https://www.mdx.ac.ae",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "bits-dubai",
+   "name": "BITS Pilani Dubai",
+   "country": "AE",
+   "city": "Dubai",
+   "rank": 11,
+   "website": "https://www.bits-pilani.ac.in/dubai",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "oxford",
+   "name": "University of Oxford",
+   "country": "GB",
+   "city": "Oxford",
+   "rank": 1,
+   "website": "https://www.ox.ac.uk",
+   "notes": null,
+   "awards": 3,
+   "intakes": []
+  },
+  {
+   "id": "cambridge",
+   "name": "University of Cambridge",
+   "country": "GB",
+   "city": "Cambridge",
+   "rank": 2,
+   "website": "https://www.cam.ac.uk",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "imperial",
+   "name": "Imperial College London",
+   "country": "GB",
+   "city": "London",
+   "rank": 3,
+   "website": "https://www.imperial.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "ucl",
+   "name": "University College London",
+   "country": "GB",
+   "city": "London",
+   "rank": 4,
+   "website": "https://www.ucl.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "lse",
+   "name": "London School of Economics",
+   "country": "GB",
+   "city": "London",
+   "rank": 5,
+   "website": "https://www.lse.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "edinburgh",
+   "name": "University of Edinburgh",
+   "country": "GB",
+   "city": "Edinburgh",
+   "rank": 6,
+   "website": "https://www.ed.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "kcl",
+   "name": "King's College London",
+   "country": "GB",
+   "city": "London",
+   "rank": 7,
+   "website": "https://www.kcl.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "manchester",
+   "name": "University of Manchester",
+   "country": "GB",
+   "city": "Manchester",
+   "rank": 8,
+   "website": "https://www.manchester.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "bristol",
+   "name": "University of Bristol",
+   "country": "GB",
+   "city": "Bristol",
+   "rank": 9,
+   "website": "https://www.bristol.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "warwick",
+   "name": "University of Warwick",
+   "country": "GB",
+   "city": "Coventry",
+   "rank": 10,
+   "website": "https://warwick.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "glasgow",
+   "name": "University of Glasgow",
+   "country": "GB",
+   "city": "Glasgow",
+   "rank": 11,
+   "website": "https://www.gla.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "durham",
+   "name": "Durham University",
+   "country": "GB",
+   "city": "Durham",
+   "rank": 12,
+   "website": "https://www.durham.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "standrews",
+   "name": "University of St Andrews",
+   "country": "GB",
+   "city": "St Andrews",
+   "rank": 13,
+   "website": "https://www.st-andrews.ac.uk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "utokyo",
+   "name": "University of Tokyo",
+   "country": "JP",
+   "city": "Tokyo",
+   "rank": 1,
+   "website": "https://www.u-tokyo.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "kyoto",
+   "name": "Kyoto University",
+   "country": "JP",
+   "city": "Kyoto",
+   "rank": 2,
+   "website": "https://www.kyoto-u.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "osaka",
+   "name": "Osaka University",
+   "country": "JP",
+   "city": "Osaka",
+   "rank": 3,
+   "website": "https://www.osaka-u.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "tohoku",
+   "name": "Tohoku University",
+   "country": "JP",
+   "city": "Sendai",
+   "rank": 4,
+   "website": "https://www.tohoku.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "isct",
+   "name": "Institute of Science Tokyo",
+   "country": "JP",
+   "city": "Tokyo",
+   "rank": 5,
+   "website": "https://www.isct.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "nagoya",
+   "name": "Nagoya University",
+   "country": "JP",
+   "city": "Nagoya",
+   "rank": 6,
+   "website": "https://www.nagoya-u.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "kyushu",
+   "name": "Kyushu University",
+   "country": "JP",
+   "city": "Fukuoka",
+   "rank": 7,
+   "website": "https://www.kyushu-u.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "hokkaido",
+   "name": "Hokkaido University",
+   "country": "JP",
+   "city": "Sapporo",
+   "rank": 8,
+   "website": "https://www.global.hokudai.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "keio",
+   "name": "Keio University",
+   "country": "JP",
+   "city": "Tokyo",
+   "rank": 9,
+   "website": "https://www.keio.ac.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "waseda",
+   "name": "Waseda University",
+   "country": "JP",
+   "city": "Tokyo",
+   "rank": 10,
+   "website": "https://www.waseda.jp",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "um",
+   "name": "Universiti Malaya",
+   "country": "MY",
+   "city": "Kuala Lumpur",
+   "rank": 1,
+   "website": "https://www.um.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "ukm",
+   "name": "Universiti Kebangsaan Malaysia",
+   "country": "MY",
+   "city": "Bangi",
+   "rank": 2,
+   "website": "https://www.ukm.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "upm",
+   "name": "Universiti Putra Malaysia",
+   "country": "MY",
+   "city": "Serdang",
+   "rank": 3,
+   "website": "https://www.upm.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "usm",
+   "name": "Universiti Sains Malaysia",
+   "country": "MY",
+   "city": "Penang",
+   "rank": 4,
+   "website": "https://www.usm.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "utm",
+   "name": "Universiti Teknologi Malaysia",
+   "country": "MY",
+   "city": "Johor Bahru",
+   "rank": 5,
+   "website": "https://www.utm.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "utp",
+   "name": "Universiti Teknologi PETRONAS",
+   "country": "MY",
+   "city": "Seri Iskandar",
+   "rank": 6,
+   "website": "https://www.utp.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "taylors",
+   "name": "Taylor's University",
+   "country": "MY",
+   "city": "Subang Jaya",
+   "rank": 7,
+   "website": "https://university.taylors.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "ucsi",
+   "name": "UCSI University",
+   "country": "MY",
+   "city": "Kuala Lumpur",
+   "rank": 8,
+   "website": "https://www.ucsiuniversity.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "monash-my",
+   "name": "Monash University Malaysia",
+   "country": "MY",
+   "city": "Subang Jaya",
+   "rank": 9,
+   "website": "https://www.monash.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "nottingham-my",
+   "name": "University of Nottingham Malaysia",
+   "country": "MY",
+   "city": "Semenyih",
+   "rank": 10,
+   "website": "https://www.nottingham.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "sunway",
+   "name": "Sunway University",
+   "country": "MY",
+   "city": "Subang Jaya",
+   "rank": 11,
+   "website": "https://sunwayuniversity.edu.my",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "tudelft",
+   "name": "TU Delft",
+   "country": "NL",
+   "city": "Delft",
+   "rank": 1,
+   "website": "https://www.tudelft.nl",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "uva",
+   "name": "University of Amsterdam",
+   "country": "NL",
+   "city": "Amsterdam",
+   "rank": 2,
+   "website": "https://www.uva.nl",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "uu",
+   "name": "Utrecht University",
+   "country": "NL",
+   "city": "Utrecht",
+   "rank": 3,
+   "website": "https://www.uu.nl",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "leiden",
+   "name": "Leiden University",
+   "country": "NL",
+   "city": "Leiden",
+   "rank": 4,
+   "website": "https://www.universiteitleiden.nl",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "eur",
+   "name": "Erasmus University Rotterdam",
+   "country": "NL",
+   "city": "Rotterdam",
+   "rank": 5,
+   "website": "https://www.eur.nl",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "rug",
+   "name": "University of Groningen",
+   "country": "NL",
+   "city": "Groningen",
+   "rank": 6,
+   "website": "https://www.rug.nl",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "wur",
+   "name": "Wageningen University & Research",
+   "country": "NL",
+   "city": "Wageningen",
+   "rank": 7,
+   "website": "https://www.wur.nl",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "tue",
+   "name": "Eindhoven University of Technology",
+   "country": "NL",
+   "city": "Eindhoven",
+   "rank": 8,
+   "website": "https://www.tue.nl",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "utwente",
+   "name": "University of Twente",
+   "country": "NL",
+   "city": "Enschede",
+   "rank": 9,
+   "website": "https://www.utwente.nl",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "ru",
+   "name": "Radboud University",
+   "country": "NL",
+   "city": "Nijmegen",
+   "rank": 10,
+   "website": "https://www.ru.nl",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "maastricht",
+   "name": "Maastricht University",
+   "country": "NL",
+   "city": "Maastricht",
+   "rank": 11,
+   "website": "https://www.maastrichtuniversity.nl",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "vu",
+   "name": "Vrije Universiteit Amsterdam",
+   "country": "NL",
+   "city": "Amsterdam",
+   "rank": 12,
+   "website": "https://vu.nl",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "tilburg",
+   "name": "Tilburg University",
+   "country": "NL",
+   "city": "Tilburg",
+   "rank": 13,
+   "website": "https://www.tilburguniversity.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "nus",
+   "name": "National University of Singapore",
+   "country": "SG",
+   "city": "Singapore",
+   "rank": 1,
+   "website": "https://nus.edu.sg",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "ntu",
+   "name": "Nanyang Technological University",
+   "country": "SG",
+   "city": "Singapore",
+   "rank": 2,
+   "website": "https://www.ntu.edu.sg",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "smu",
+   "name": "Singapore Management University",
+   "country": "SG",
+   "city": "Singapore",
+   "rank": 3,
+   "website": "https://www.smu.edu.sg",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "sutd",
+   "name": "Singapore University of Technology and Design",
+   "country": "SG",
+   "city": "Singapore",
+   "rank": 4,
+   "website": "https://www.sutd.edu.sg",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "mit",
+   "name": "Massachusetts Institute of Technology",
+   "country": "US",
+   "city": "Cambridge MA",
+   "rank": 1,
+   "website": "https://www.mit.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "stanford",
+   "name": "Stanford University",
+   "country": "US",
+   "city": "Stanford CA",
+   "rank": 2,
+   "website": "https://www.stanford.edu",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "harvard",
+   "name": "Harvard University",
+   "country": "US",
+   "city": "Cambridge MA",
+   "rank": 3,
+   "website": "https://www.harvard.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "caltech",
+   "name": "California Institute of Technology",
+   "country": "US",
+   "city": "Pasadena CA",
+   "rank": 4,
+   "website": "https://www.caltech.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "princeton",
+   "name": "Princeton University",
+   "country": "US",
+   "city": "Princeton NJ",
+   "rank": 5,
+   "website": "https://www.princeton.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "yale",
+   "name": "Yale University",
+   "country": "US",
+   "city": "New Haven CT",
+   "rank": 6,
+   "website": "https://www.yale.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "uchicago",
+   "name": "University of Chicago",
+   "country": "US",
+   "city": "Chicago IL",
+   "rank": 7,
+   "website": "https://www.uchicago.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "columbia",
+   "name": "Columbia University",
+   "country": "US",
+   "city": "New York NY",
+   "rank": 8,
+   "website": "https://www.columbia.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "upenn",
+   "name": "University of Pennsylvania",
+   "country": "US",
+   "city": "Philadelphia PA",
+   "rank": 9,
+   "website": "https://www.upenn.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "jhu",
+   "name": "Johns Hopkins University",
+   "country": "US",
+   "city": "Baltimore MD",
+   "rank": 10,
+   "website": "https://www.jhu.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "cornell",
+   "name": "Cornell University",
+   "country": "US",
+   "city": "Ithaca NY",
+   "rank": 11,
+   "website": "https://www.cornell.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "berkeley",
+   "name": "UC Berkeley",
+   "country": "US",
+   "city": "Berkeley CA",
+   "rank": 12,
+   "website": "https://www.berkeley.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "cmu",
+   "name": "Carnegie Mellon University",
+   "country": "US",
+   "city": "Pittsburgh PA",
+   "rank": 13,
+   "website": "https://www.cmu.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "umich",
+   "name": "University of Michigan",
+   "country": "US",
+   "city": "Ann Arbor MI",
+   "rank": 14,
+   "website": "https://umich.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "ucla",
+   "name": "UCLA",
+   "country": "US",
+   "city": "Los Angeles CA",
+   "rank": 15,
+   "website": "https://www.ucla.edu",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "amherst",
+   "name": "Amherst College",
+   "country": "US",
+   "city": "Amherst MA",
+   "rank": 16,
+   "website": "https://www.amherst.edu",
+   "notes": "need-blind for internationals",
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "dartmouth",
+   "name": "Dartmouth College",
+   "country": "US",
+   "city": "Hanover NH",
+   "rank": 17,
+   "website": "https://home.dartmouth.edu",
+   "notes": "need-blind for internationals",
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "bowdoin",
+   "name": "Bowdoin College",
+   "country": "US",
+   "city": "Brunswick ME",
+   "rank": 18,
+   "website": "https://www.bowdoin.edu",
+   "notes": "need-blind for internationals",
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "utoronto",
+   "name": "University of Toronto",
+   "country": "CA",
+   "city": "Toronto",
+   "rank": 1,
+   "website": "https://www.utoronto.ca",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "ethz",
+   "name": "ETH Zurich",
+   "country": "CH",
+   "city": "Zurich",
+   "rank": 1,
+   "website": "https://ethz.ch",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  },
+  {
+   "id": "tum",
+   "name": "Technical University of Munich",
+   "country": "DE",
+   "city": "Munich",
+   "rank": 1,
+   "website": "https://www.tum.de",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "hku",
+   "name": "University of Hong Kong",
+   "country": "HK",
+   "city": "Hong Kong",
+   "rank": 1,
+   "website": "https://www.hku.hk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "hkust",
+   "name": "HKUST",
+   "country": "HK",
+   "city": "Hong Kong",
+   "rank": 2,
+   "website": "https://hkust.edu.hk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "cuhk",
+   "name": "Chinese University of Hong Kong",
+   "country": "HK",
+   "city": "Hong Kong",
+   "rank": 3,
+   "website": "https://www.cuhk.edu.hk",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "kaist",
+   "name": "KAIST",
+   "country": "KR",
+   "city": "Daejeon",
+   "rank": 1,
+   "website": "https://www.kaist.ac.kr",
+   "notes": null,
+   "awards": 0,
+   "intakes": []
+  },
+  {
+   "id": "kaust",
+   "name": "KAUST",
+   "country": "SA",
+   "city": "Thuwal",
+   "rank": 1,
+   "website": "https://www.kaust.edu.sa",
+   "notes": null,
+   "awards": 1,
+   "intakes": []
+  }
+ ]
+}

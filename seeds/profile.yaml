@@ -1,0 +1,80 @@
+# Shared defaults for the pipeline: eligibility filtering, ranking, the digest and the
+# reminder emails. This file is public, so keep it neutral.
+#
+# Put YOUR settings (nationality, levels, priority countries, ...) in profile.local.yaml in the
+# project root (git-ignored), or in the RADAR_PROFILE_YAML variable for GitHub Actions. Both
+# override the values below. See profile.local.example.yaml.
+#
+# Visitors of the website don't use this file at all: they pick their own countries, level
+# and passport in the browser.
+
+# ISO 3166 alpha-2 country code of your passport, e.g. IN, PK, NG, ID.
+# null = unknown: nationality-restricted awards show as "check eligibility".
+nationality: null
+
+# Which awards to show: any of bachelor, master, phd. Empty = all levels.
+levels: []
+
+# Optional: your fields of study. Awards limited to other fields score lower.
+# Free text, matched loosely, e.g. ["computer science", "ai", "engineering"].
+fields: []
+
+# Optional: "female" unlocks women-only awards (AAUW, P.E.O., ...). null = not shown as eligible.
+gender: null
+
+# Priority countries and their ranking boost (used by the digest). Everything else is still
+# included. Empty here; set your own in profile.local.yaml, e.g. {NL: 20, GB: 15}.
+priority_countries: {}
+
+scoring:
+  funding:      # points by funding type / coverage
+    full: 40
+    salaried: 40
+    coverage_75: 30
+    coverage_50: 22
+    coverage_25: 14
+    coverage_low: 6
+  eligible: 25
+  eligible_unknown: 10
+  field_match: 15
+  field_neutral: 8
+  closing_soon: 10
+  opening_soon: 5
+  verified_official: 5
+
+digest:
+  min_coverage_pct: 25      # partial awards below this go only to the dashboard
+  closing_soon_days: 14
+  opening_soon_days: 30
+  wildcards: 3              # top non-priority-country picks per digest
+  max_items_per_section: 12
+
+notify:
+  # telegram | email | none
+  # none = digest is printed and saved to reports/ only.
+  # Secrets come from environment variables, never this file:
+  #   telegram: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+  #   email:    SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, DIGEST_TO
+  channel: none
+
+# Reminder emails (sent by the website's daily cron, see web/). Only awards that match this
+# profile (level, eligibility, not a loan, enough coverage) are included.
+reminders:
+  days_before: [30, 14, 7, 3, 1]   # deadline reminders
+  opening_days_before: [7, 0]      # "applications open in 7 days" / "open today"
+  weekly_overview: monday          # a summary of the next weeks on this weekday; false = off
+  overview_days: 45
+
+llm:
+  enabled: true
+  provider: gemini          # gemini | anthropic   (API key via env: GEMINI_API_KEY / ANTHROPIC_API_KEY)
+  model: gemini-3.8-flash   # cheaper: gemini-3.1-flash-lite · stronger: gemini-4-argon
+  thinking: low             # gemini thinking level: minimal | low | medium | high ("" = model default)
+  min_seconds_between_calls: 0   # set ~6 on the free tier to stay under its per-minute limit
+  max_page_chars: 150000    # longer pages are cut (and logged) before extraction
+
+fetch:
+  min_delay_seconds: 2      # per domain
+  timeout_seconds: 30
+  user_agent: "Mozilla/5.0 (X11; Linux x86_64) ScholarshipRadar/0.1 (personal, non-commercial; respects robots.txt)"
+  concurrency: 6

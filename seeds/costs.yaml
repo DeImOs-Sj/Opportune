@@ -1,0 +1,47 @@
+# Rough yearly cost of attendance for international (non-EU) students, in EUR.
+# Used ONLY to estimate how much of the cost a partial award covers (est_coverage_pct).
+# These are ballpark figures. Refine them for the universities you care about.
+
+eur_rates:        # 1 unit of currency = X EUR (approximate, update occasionally)
+  EUR: 1.0
+  USD: 0.92
+  GBP: 1.17
+  SGD: 0.69
+  JPY: 0.0062
+  MYR: 0.20
+  AED: 0.25
+  AUD: 0.61
+  CAD: 0.67
+  CHF: 1.05
+  SEK: 0.088
+  HKD: 0.118
+  KRW: 0.00068
+  CNY: 0.13
+  INR: 0.011
+  SAR: 0.245
+
+program_years: {bachelor: 4, master: 1.5, phd: 4}
+
+countries:
+  NL: {tuition: {bachelor: 12000, master: 19000, phd: 0}, living: 14000}
+  US: {tuition: {bachelor: 55000, master: 45000, phd: 0}, living: 22000}
+  GB: {tuition: {bachelor: 28000, master: 30000, phd: 25000}, living: 17000}
+  SG: {tuition: {bachelor: 30000, master: 35000, phd: 20000}, living: 15000}
+  JP: {tuition: {bachelor: 5500, master: 5500, phd: 5500}, living: 12000}
+  MY: {tuition: {bachelor: 7000, master: 6000, phd: 5000}, living: 6000}
+  AE: {tuition: {bachelor: 22000, master: 20000, phd: 15000}, living: 16000}
+  DE: {tuition: {bachelor: 700, master: 700, phd: 700}, living: 12000}
+  IE: {tuition: {bachelor: 20000, master: 20000, phd: 15000}, living: 15000}
+  IT: {tuition: {bachelor: 3000, master: 3500, phd: 0}, living: 10000}
+  FR: {tuition: {bachelor: 3000, master: 4000, phd: 400}, living: 12000}
+  SE: {tuition: {bachelor: 13000, master: 15000, phd: 0}, living: 11000}
+  CH: {tuition: {bachelor: 1500, master: 1500, phd: 0}, living: 25000}
+  AU: {tuition: {bachelor: 30000, master: 32000, phd: 28000}, living: 18000}
+  CA: {tuition: {bachelor: 28000, master: 22000, phd: 10000}, living: 15000}
+  HK: {tuition: {bachelor: 18000, master: 20000, phd: 5000}, living: 15000}
+  KR: {tuition: {bachelor: 5000, master: 6000, phd: 6000}, living: 10000}
+  CN: {tuition: {bachelor: 3500, master: 4000, phd: 4500}, living: 8000}
+  HU: {tuition: {bachelor: 5000, master: 6000, phd: 7000}, living: 8000}
+  TR: {tuition: {bachelor: 3000, master: 3000, phd: 3000}, living: 6000}
+  SA: {tuition: {bachelor: 15000, master: 15000, phd: 15000}, living: 10000}
+  default: {tuition: {bachelor: 15000, master: 15000, phd: 10000}, living: 12000}

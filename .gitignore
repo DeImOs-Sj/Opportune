@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and private settings: never commit these
+.env
+.env.*
+!.env.example
+profile.local.yaml
+
+# Web
+node_modules/
+.vercel/
+
+# data/radar.db, web/data/radar.json, web/public/calendar.ics and reports/ ARE committed on
+# purpose: the scheduled workflow saves them so state survives between runs and Vercel redeploys.

@@ -1,0 +1,79 @@
+# How many awards ("seats") each scholarship gives per year. Researched on 3 Dec 2026.
+#
+#   count:  a number when one is published (used for sorting and the timeline). Leave it out when
+#           the award has no fixed number (per-department funding, need-based aid, uncapped grants).
+#   label:  what the dashboard shows.
+#   source: where the figure comes from.
+#   unofficial: true = only aggregator sites quote this number; the provider doesn't publish one.
+#
+# A count that the daily scrape finds on an official page (with a verbatim quote) replaces these.
+
+# ── Netherlands ──
+tudelft-van-effen: {count: 16, label: "16 a year (about 2 per faculty)", source: "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships"}
+leiden-lexs: {count: 25, label: "About 25 a year, with over 1,000 applicants", source: "https://www.universiteitleiden.nl/en/scholarships/sea/leiden-university-excellence-scholarship-lexs"}
+uva-ams: {label: "1–4 per faculty (Science has 1 for Sept 2027)", source: "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/science"}
+nl-scholarship: {count: 2112, label: "2,112 a year across 47 Dutch institutions", source: "https://www.nuffic.nl/en/nl-scholarship"}
+rug-eric-bleumink: {count: 4, label: "At most 4 a year", source: "https://www.rug.nl/education/scholarships/eric-bleumink-fellowship"}
+erasmus-mundus: {count: 2500, unofficial: true, label: "About 2,000–3,000 a year across ~218 programmes", source: "https://globaladmissions.com/scholarship/erasmus-mundus-scholarship"}
+
+# ── USA ──
+knight-hennessy: {count: 100, label: "Up to 100 a year", source: "https://knight-hennessy.stanford.edu/admission/before-you-apply/why-khs"}
+fulbright-foreign: {count: 4000, label: "About 4,000 a year, across 160+ countries", source: "https://foreign.fulbrightonline.org/about/foreign-student-program"}
+us-funded-phd: {label: "Set by each department"}
+us-need-blind-ug: {label: "No fixed number: aid covers every admitted student's need"}
+
+# ── UK ──
+chevening: {count: 1000, label: "More than 1,000 a year", source: "https://study-uk.britishcouncil.org/scholarships-funding/chevening-scholarships"}
+commonwealth-masters: {count: 800, label: "About 800 a year across all CSC schemes", source: "https://cscuk.fcdo.gov.uk/apply"}
+gates-cambridge: {count: 75, label: "About 75 a year", source: "https://student-funding.cam.ac.uk/fund/gates-cambridge-scholarship-2026"}
+clarendon: {count: 200, label: "Over 200 new a year (230+ in 2025/26)", source: "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon/about/purpose"}
+rhodes: {count: 100, label: "Over 100 a year (32 from the USA)", source: "https://www.rhodeshouse.ox.ac.uk/scholarships/key-facts-about-the-rhodes-scholarship/"}
+great-scholarships: {count: 140, label: "140+ awards from 60+ universities"}
+reach-oxford: {count: 3, unofficial: true, label: "About 2–3 a year", source: "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford"}
+uk-phd-studentships: {label: "Thousands; each programme caps international places"}
+wellcome-phd: {label: "Set by each programme"}
+felix: {count: 20, label: "About 20 a year (Oxford up to 7, Reading up to 5, SOAS)", source: "https://felixscholarship.org/about"}
+
+# ── Singapore ──
+singa: {count: 240, unofficial: true, label: "About 240 a year (A*STAR doesn't publish a number)", source: "https://scholars4dev.com/13831/singapore-international-graduate-award"}
+moe-tuition-grant: {label: "No fixed cap: granted to eligible students who sign the bond"}
+sg-research-scholarship: {label: "Set by each department"}
+
+# ── Japan ──
+mext-embassy: {label: "Quota set per country by the Japanese embassy"}
+mext-university: {label: "Each university nominates its own candidates"}
+jp-tuition-waiver: {label: "No fixed number; decided each semester"}
+
+# ── Malaysia / UAE ──
+mis: {label: "Not published"}
+my-gra: {label: "Depends on supervisors' research grants"}
+mbzuai: {label: "Funding comes with admission"}
+khalifa: {label: "Funding comes with admission"}
+nyuad-aid: {label: "No fixed number: need-based aid for admitted students"}
+
+# ── Europe ──
+si-global-professionals: {count: 232, label: "232 awarded for 2026/27", source: "https://si.se/en/232-international-students-receive-the-si-scholarships"}
+swiss-gov-excellence: {count: 225, label: "200–250 places a year (new and ongoing)", source: "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships"}
+eth-esop: {count: 60, label: "About 60 for 2027/28", source: "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"}
+eiffel: {count: 470, unofficial: true, label: "About 400 Master's + 70 PhD a year", source: "https://globaladmissions.com/scholarship/eiffel-scholarship"}
+stipendium-hungaricum: {count: 5000, unofficial: true, label: "About 5,000 a year across ~80 partner countries", source: "https://www.visagrad.com/blog/stipendium-hungaricum-2027-guide"}
+turkiye-burslari: {count: 5000, unofficial: true, label: "About 4,000–5,000 a year, from ~200,000 applicants", source: "https://taktikedu.com/en/guides/turkiye-burslari-scholarship-2027"}
+goi-ies: {count: 60, label: "60 a year", source: "https://www.tcd.ie/study/international/scholarships/postgraduate/goi/"}
+deutschlandstipendium: {label: "Set by each university"}
+italy-dsu: {label: "Need-based; regional quotas"}
+daad-study: {label: "Set by each DAAD programme"}
+
+# ── East Asia / Middle East ──
+gks-graduate: {count: 2000, label: "2,000 in 2026 (incl. the R&D track)", source: "https://www.koreajoongangdaily.com/korea/graduate-global-korea-scholarship-quota-to-increase-in-2026-with-more-emphasis-on-rd/12073320"}
+csc-china: {label: "Thousands; quota set per country"}
+schwarzman: {count: 150, label: "150 for the class of 2026–27, from 5,800 applicants", source: "https://schwarzmanscholars.org/events-and-news/schwarzman-scholars-announces-its-eleventh-cohort-the-class-of-2026-2027"}
+hkpfs: {count: 400, label: "400 for 2027/28", source: "https://cerg1.ugc.edu.hk/hkpfs"}
+kaust-fellowship: {label: "Funding comes with admission"}
+
+# ── Portable / international ──
+lester-pearson: {count: 37, label: "About 37 a year", source: "https://future.utoronto.ca/pearson-scholarships"}
+rotary-peace: {count: 130, label: "Up to 130 a year (50 Master's, 80 certificate)", source: "https://my.rotary.org/es/Node/872"}
+rotary-global-grant: {label: "Set by each Rotary district"}
+mastercard-scholars: {label: "Set by each partner university"}
+inlaks: {label: "No fixed number published", source: "https://inlaksfoundation.org/about"}
+zonta-amelia-earhart: {count: 30, label: "Up to 30 a year", source: "https://zonta.org/aefellowship"}

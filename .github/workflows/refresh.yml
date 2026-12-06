@@ -1,0 +1,56 @@
+name: Refresh data
+
+# Fetches every source, extracts changes with the LLM, and commits the results.
+# Each commit makes Vercel rebuild the website with the new data.
+on:
+  schedule:
+    # 14:30 UTC on days 1, 5, 9, ... 29 of each month (about every 4 days).
+    - cron: "30 14 */4 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Install
+        run: uv sync --python 3.12
+
+      - name: Test
+        run: uv run pytest -q
+
+      - name: Run the radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Your private profile (levels, nationality, priority countries) as YAML text.
+          # A secret, so it's masked in the (public) Actions logs.
+          RADAR_PROFILE_YAML: ${{ secrets.RADAR_PROFILE_YAML }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          DIGEST_TO: ${{ secrets.DIGEST_TO }}
+        run: uv run radar run --send
+
+      - name: Save results
+        run: |
+          git config user.name "scholarship-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/radar.db web/data/radar.json web/public/calendar.ics reports
+          git diff --cached --quiet || git commit -m "data: refresh $(date -u +%F)"
+          git push

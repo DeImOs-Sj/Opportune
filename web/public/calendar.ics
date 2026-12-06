@@ -1,0 +1,845 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scholarship Radar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Scholarship Radar
+X-WR-CALDESC:Scholarship deadlines and opening dates
+BEGIN:VEVENT
+UID:tudelft-van-effen-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Justus & Louise van Effen Excellence Scholarship (estima
+ te)
+DESCRIPTION:Fully funded\nTU Delft\nhttps://www.tudelft.nl/en/education/st
+ udy-programme-orientation/practical-matters/scholarships
+URL:https://www.tudelft.nl/en/education/study-programme-orientation/practi
+ cal-matters/scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Justus & Louise van Effen Excellence Schol
+ arship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tue-talent-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Deadline: Eindhoven Talent Scholarship
+DESCRIPTION:Partial: amount not stated\nTU Eindhoven\nhttps://www.tue.nl/e
+ n/education/become-a-tue-student/scholarships-and-grants
+URL:https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-
+ grants
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Eindhoven Talent Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:uva-ams-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Amsterdam Merit Scholarship
+DESCRIPTION:Partial: amount not stated\nUniversity of Amsterdam\nhttps://w
+ ww.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/ams
+ terdam-merit-scholarship
+URL:https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-
+ and-loans/amsterdam-merit-scholarship
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Amsterdam Merit Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leiden-lexs-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Leiden University Excellence Scholarship (LExS) (estimat
+ e)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nPartial: a
+ mount not stated\nLeiden University\nhttps://www.universiteitleiden.nl/en/
+ scholarships
+URL:https://www.universiteitleiden.nl/en/scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Leiden University Excellence Scholarship (
+ LExS)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-scholarship-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: NL Scholarship (formerly Holland Scholarship)
+DESCRIPTION:Partial: EUR 5\,000 one-time (≈10% of costs)\nDutch Ministry
+  of Education + Dutch universities\nhttps://studyinholland.nl/finances/hol
+ land-scholarship
+URL:https://studyinholland.nl/finances/holland-scholarship
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: NL Scholarship (formerly Holland Scholarsh
+ ip)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:orange-tulip-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Orange Tulip Scholarship (estimate)
+DESCRIPTION:Partial: amount not stated\nNuffic Neso + Dutch institutions\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Orange Tulip Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastricht-nlhp-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: NL-High Potential Scholarship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nMaastricht University\nhttps://www.maastrichtuniversity.nl/support/you
+ r-studies-begin/coming-maastricht-university-abroad/scholarships
+URL:https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-
+ maastricht-university-abroad/scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: NL-High Potential Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rug-eric-bleumink-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Eric Bleumink Fund (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nUniversity of Groningen\nhttps://www.rug.nl/education/scholarships/eri
+ c-bleumink-fund
+URL:https://www.rug.nl/education/scholarships/eric-bleumink-fund
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Eric Bleumink Fund
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-mundus-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Erasmus Mundus Joint Masters scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nEuropean Commission (EACEA)\nhttps://www.eacea.ec.europa.eu/scholarshi
+ ps/erasmus-mundus-catalogue_en
+URL:https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_e
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Erasmus Mundus Joint Masters scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:us-funded-phd-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Funded PhD (research/teaching assistantship) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nSalaried (
+ paid position)\nUS research universities\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Funded PhD (research/teaching assistantshi
+ p)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:knight-hennessy-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Deadline: Knight-Hennessy Scholars (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nStanford University\nhttps://knight-hennessy.stanford.edu/admission
+URL:https://knight-hennessy.stanford.edu/admission
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Knight-Hennessy Scholars
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aauw-international-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Deadline: AAUW International Fellowships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nPartial: U
+ SD 20\,000 one-time (≈18% of costs)\nAmerican Association of University 
+ Women\nhttps://www.aauw.org/resources/programs/fellowships-grants/aauw-int
+ ernational-fellowships/
+URL:https://www.aauw.org/resources/programs/fellowships-grants/aauw-intern
+ ational-fellowships/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: AAUW International Fellowships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chevening-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Deadline: Chevening Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nUK Foreign\, Commonwealth & Development Office\nhttps://www.chevening.
+ org/scholarships/
+URL:https://www.chevening.org/scholarships/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Chevening Scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chevening-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Opens: Chevening Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nUK Foreign\, Commonwealth & Development Office\nhttps://www.chevening.
+ org/scholarships/
+URL:https://www.chevening.org/scholarships/
+END:VEVENT
+BEGIN:VEVENT
+UID:commonwealth-masters-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Deadline: Commonwealth Master's and PhD Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nCommonwealth Scholarship Commission in the UK\nhttps://cscuk.fcdo.gov.
+ uk/scholarships/
+URL:https://cscuk.fcdo.gov.uk/scholarships/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Commonwealth Master's and PhD Scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gates-cambridge-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: Gates Cambridge Scholarship
+DESCRIPTION:Fully funded\nGates Cambridge Trust\nhttps://www.gatescambridg
+ e.org/
+URL:https://www.gatescambridge.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Gates Cambridge Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:clarendon-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Clarendon Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nUniversity of Oxford\nhttps://www.ox.ac.uk/clarendon
+URL:https://www.ox.ac.uk/clarendon
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Clarendon Scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rhodes-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Deadline: Rhodes Scholarship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nRhodes Trust\nhttps://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes
+ -scholarship/
+URL:https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Rhodes Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:great-scholarships-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Deadline: GREAT Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nPartial: G
+ BP 10\,000 one-time (≈17% of costs)\nBritish Council + UK universities\n
+ https://study-uk.britishcouncil.org/scholarships-funding/great-scholarship
+ s
+URL:https://study-uk.britishcouncil.org/scholarships-funding/great-scholar
+ ships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: GREAT Scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:great-scholarships-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Opens: GREAT Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nPartial: G
+ BP 10\,000 one-time (≈17% of costs)\nBritish Council + UK universities\n
+ https://study-uk.britishcouncil.org/scholarships-funding/great-scholarship
+ s
+URL:https://study-uk.britishcouncil.org/scholarships-funding/great-scholar
+ ships
+END:VEVENT
+BEGIN:VEVENT
+UID:wellcome-phd-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Wellcome Trust PhD programmes (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nWellcome Trust\nhttps://wellcome.org/grant-funding/schemes/phd-program
+ mes-clinicians-and-scientists
+URL:https://wellcome.org/grant-funding/schemes/phd-programmes-clinicians-a
+ nd-scientists
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Wellcome Trust PhD programmes
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:singa-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Singapore International Graduate Award (SINGA) (estimate
+ )
+DESCRIPTION:Fully funded\nA*STAR\, NUS\, NTU\, SUTD\nhttps://www.a-star.ed
+ u.sg/scholarships/home/scholarships
+URL:https://www.a-star.edu.sg/scholarships/home/scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Singapore International Graduate Award (SI
+ NGA)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sg-research-scholarship-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: NUS / NTU Research Scholarship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nNUS\, NTU\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: NUS / NTU Research Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mext-embassy-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: MEXT Japanese Government Scholarship (Embassy recommenda
+ tion) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nGovernment of Japan (MEXT)\nhttps://www.studyinjapan.go.jp/en/planning
+ /scholarships/about-scholarships
+URL:https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholars
+ hips
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: MEXT Japanese Government Scholarship (Emba
+ ssy recommendation)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mext-embassy-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Opens: MEXT Japanese Government Scholarship (Embassy recommendatio
+ n) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nGovernment of Japan (MEXT)\nhttps://www.studyinjapan.go.jp/en/planning
+ /scholarships/about-scholarships
+URL:https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholars
+ hips
+END:VEVENT
+BEGIN:VEVENT
+UID:mis-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Deadline: Malaysia International Scholarship (MIS) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nMalaysian Ministry of Higher Education\nhttps://biasiswa.mohe.gov.my/I
+ NTER/index.php
+URL:https://biasiswa.mohe.gov.my/INTER/index.php
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Malaysia International Scholarship (MIS)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mis-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Opens: Malaysia International Scholarship (MIS) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nMalaysian Ministry of Higher Education\nhttps://biasiswa.mohe.gov.my/I
+ NTER/index.php
+URL:https://biasiswa.mohe.gov.my/INTER/index.php
+END:VEVENT
+BEGIN:VEVENT
+UID:mbzuai-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: MBZUAI fully funded MSc / PhD (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nMBZUAI\nhttps://mbzuai.ac.ae/admissions/graduate-masters-admissions
+URL:https://mbzuai.ac.ae/admissions/graduate-masters-admissions
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: MBZUAI fully funded MSc / PhD
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daad-study-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Deadline: DAAD Study Scholarships (e.g. STEM\, EPOS) (estimate)
+DESCRIPTION:Fully funded\nDAAD\nhttps://www2.daad.de/deutschland/stipendiu
+ m/datenbank/en/21148-scholarship-database/
+URL:https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholar
+ ship-database/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: DAAD Study Scholarships (e.g. STEM\, EPOS)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-global-professionals-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Swedish Institute Scholarships for Global Professionals
+DESCRIPTION:Fully funded\nSwedish Institute\nhttps://si.se/en/apply/schola
+ rships/swedish-institute-scholarships-for-global-professionals/
+URL:https://si.se/en/apply/scholarships/swedish-institute-scholarships-for
+ -global-professionals/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Swedish Institute Scholarships for Global 
+ Professionals
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:swiss-gov-excellence-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Swiss Government Excellence Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nSwiss Confederation (SERI)\nhttps://www.sbfi.admin.ch/sbfi/en/home/edu
+ cation/scholarships-and-grants/swiss-government-excellence-scholarships.ht
+ ml
+URL:https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-gran
+ ts/swiss-government-excellence-scholarships.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Swiss Government Excellence Scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-esop-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: ETH Excellence Scholarship & Opportunity Programme (ESOP
+ ) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nETH Zurich\nhttps://ethz.ch/en/studies/financial/scholarships/excellen
+ cescholarship.html
+URL:https://ethz.ch/en/studies/financial/scholarships/excellencescholarshi
+ p.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: ETH Excellence Scholarship & Opportunity P
+ rogramme (ESOP)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eiffel-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Eiffel Excellence Scholarship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nCampus France\nhttps://www.campusfrance.org/en/eiffel-scholarship-prog
+ ram-of-excellence
+URL:https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellen
+ ce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Eiffel Excellence Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:stipendium-hungaricum-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Stipendium Hungaricum (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nTempus Public Foundation (Hungary)\nhttps://stipendiumhungaricum.hu/
+URL:https://stipendiumhungaricum.hu/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Stipendium Hungaricum
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:turkiye-burslari-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Deadline: Türkiye Burslari (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nGovernment of Türkiye\nhttps://www.turkiyeburslari.gov.tr/
+URL:https://www.turkiyeburslari.gov.tr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Türkiye Burslari
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:turkiye-burslari-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Opens: Türkiye Burslari (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nGovernment of Türkiye\nhttps://www.turkiyeburslari.gov.tr/
+URL:https://www.turkiyeburslari.gov.tr/
+END:VEVENT
+BEGIN:VEVENT
+UID:gks-graduate-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Global Korea Scholarship (Graduate) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nKorean Government (NIIED)\nhttps://www.studyinkorea.go.kr/
+URL:https://www.studyinkorea.go.kr/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Global Korea Scholarship (Graduate)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:csc-china-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Chinese Government Scholarship (CSC) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nChina Scholarship Council\nhttps://www.campuschina.org/
+URL:https://www.campuschina.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Chinese Government Scholarship (CSC)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:schwarzman-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Deadline: Schwarzman Scholars (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nSchwarzman Scholars (Tsinghua University)\nhttps://www.schwarzmanschol
+ ars.org/
+URL:https://www.schwarzmanscholars.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Schwarzman Scholars
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:hkpfs-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Deadline: Hong Kong PhD Fellowship Scheme (HKPFS) (estimate)
+DESCRIPTION:Fully funded\nResearch Grants Council\, Hong Kong\nhttps://cer
+ g1.ugc.edu.hk/hkpfs/index.html
+URL:https://cerg1.ugc.edu.hk/hkpfs/index.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Hong Kong PhD Fellowship Scheme (HKPFS)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kaust-fellowship-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: KAUST Fellowship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nKAUST\nhttps://www.kaust.edu.sa/en/study
+URL:https://www.kaust.edu.sa/en/study
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: KAUST Fellowship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:goi-ies-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Government of Ireland International Education Scholarshi
+ p (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nHigher Education Authority (Ireland)\nhttps://hea.ie/policy/internatio
+ nalisation/goi-ies/
+URL:https://hea.ie/policy/internationalisation/goi-ies/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Government of Ireland International Educat
+ ion Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:italy-dsu-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Deadline: Italian regional DSU grants (ER.GO\, DSU Lazio\, EDISU P
+ iemonte...) (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nPartial: E
+ UR 7\,000/yr (≈52% of costs)\nItalian regional agencies\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Italian regional DSU grants (ER.GO\, DSU L
+ azio\, EDISU Piemonte...)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:australia-awards-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Deadline: Australia Awards Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nAustralian Government (DFAT)\nhttps://www.dfat.gov.au/people-to-people
+ /australia-awards/australia-awards-scholarships
+URL:https://www.dfat.gov.au/people-to-people/australia-awards/australia-aw
+ ards-scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Australia Awards Scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:australia-awards-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Opens: Australia Awards Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nAustralian Government (DFAT)\nhttps://www.dfat.gov.au/people-to-people
+ /australia-awards/australia-awards-scholarships
+URL:https://www.dfat.gov.au/people-to-people/australia-awards/australia-aw
+ ards-scholarships
+END:VEVENT
+BEGIN:VEVENT
+UID:rotary-peace-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: Rotary Peace Fellowship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nRotary Foundation\nhttps://www.rotary.org/en/get-involved/our-programs
+ /peace-fellowships
+URL:https://www.rotary.org/en/get-involved/our-programs/peace-fellowships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Rotary Peace Fellowship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotary-peace-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Opens: Rotary Peace Fellowship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nRotary Foundation\nhttps://www.rotary.org/en/get-involved/our-programs
+ /peace-fellowships
+URL:https://www.rotary.org/en/get-involved/our-programs/peace-fellowships
+END:VEVENT
+BEGIN:VEVENT
+UID:jj-wbgsp-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP) (
+ estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nWorld Bank\nhttps://www.worldbank.org/en/programs/scholarships
+URL:https://www.worldbank.org/en/programs/scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Joint Japan/World Bank Graduate Scholarshi
+ p (JJ/WBGSP)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jj-wbgsp-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Opens: Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP) (est
+ imate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nWorld Bank\nhttps://www.worldbank.org/en/programs/scholarships
+URL:https://www.worldbank.org/en/programs/scholarships
+END:VEVENT
+BEGIN:VEVENT
+UID:boell-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Heinrich Böll Foundation Scholarship
+DESCRIPTION:Fully funded\nHeinrich Böll Stiftung\nhttps://www.boell.de/en
+ /scholarships
+URL:https://www.boell.de/en/scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Heinrich Böll Foundation Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:boell-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Opens: Heinrich Böll Foundation Scholarship
+DESCRIPTION:Fully funded\nHeinrich Böll Stiftung\nhttps://www.boell.de/en
+ /scholarships
+URL:https://www.boell.de/en/scholarships
+END:VEVENT
+BEGIN:VEVENT
+UID:inlaks-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Inlaks Shivdasani Foundation Scholarship
+DESCRIPTION:Fully funded\nInlaks Shivdasani Foundation\nhttps://www.inlaks
+ foundation.org/
+URL:https://www.inlaksfoundation.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Inlaks Shivdasani Foundation Scholarship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:inlaks-opens_on@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Opens: Inlaks Shivdasani Foundation Scholarship
+DESCRIPTION:Fully funded\nInlaks Shivdasani Foundation\nhttps://www.inlaks
+ foundation.org/
+URL:https://www.inlaksfoundation.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:felix-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Felix Scholarships (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nFully fund
+ ed\nFelix Trust (Oxford\, Reading\, SOAS)\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Felix Scholarships
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zonta-amelia-earhart-deadline@scholarship-radar
+DTSTAMP:20261203T095457Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Deadline: Zonta Amelia Earhart Fellowship (estimate)
+DESCRIPTION:Month-level estimate: exact day not announced yet.\nPartial: U
+ SD 10\,000 one-time (≈10% of costs)\nZonta International\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Zonta Amelia Earhart Fellowship
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

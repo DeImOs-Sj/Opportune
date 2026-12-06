@@ -1,0 +1,10 @@
+# Copy to profile.local.yaml (git-ignored) and edit. Anything here overrides seeds/profile.yaml.
+nationality: IN            # ISO code of your passport; enables exact eligibility
+levels: [master, phd]
+fields: ["computer science", "ai"]
+priority_countries:        # ranking boost in the digest
+  NL: 20
+  GB: 15
+  SG: 15
+notify:
+  channel: none            # telegram | email | none  (the digest; reminders are separate)

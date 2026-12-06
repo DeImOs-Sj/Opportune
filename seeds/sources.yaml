@@ -1,0 +1,85 @@
+# Every page the radar watches.
+#   kind:      official (truth) | aggregator (discovery only)
+#   country:   ISO code of the host country (or INT for global/portable)
+#   refs:      scholarship / university ids this page is about (helps matching)
+#   js:        true = needs a real browser (install the `js` extra)
+#   frequency: daily | weekly
+#   enabled:   false = skip (with `why`). Sites that refuse automated requests are disabled,
+#              not worked around; their schemes are covered by seeds + aggregators.
+# Run `uv run radar check-sources` after editing to verify the URLs respond.
+
+# ── 🇳🇱 Netherlands ──
+- {id: tudelft-scholarships, url: "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships", kind: official, country: NL, refs: [tudelft-van-effen, tudelft]}
+- {id: tue-scholarships, url: "https://www.tue.nl/en/education/become-a-tue-student/scholarships-and-grants", kind: official, country: NL, refs: [tue-talent, tue]}
+- {id: uva-ams, url: "https://www.uva.nl/en/education/fees-and-funding/masters-scholarships-and-loans/amsterdam-merit-scholarship", kind: official, country: NL, refs: [uva-ams, uva]}
+- {id: leiden-scholarships, url: "https://www.universiteitleiden.nl/en/scholarships", kind: official, country: NL, refs: [leiden-lexs, leiden]}
+- {id: uu-ues, url: "https://www.uu.nl/en/masters/utrecht-excellence-scholarships", kind: official, country: NL, refs: [utrecht-ues, uu]}
+- {id: vu-scholarships, url: "https://vu.nl/en/education/more-about/incoming-master-scholarships", kind: official, country: NL, refs: [vu, nl-scholarship]}
+- {id: nl-scholarship, url: "https://studyinholland.nl/finances/holland-scholarship", kind: official, country: NL, refs: [nl-scholarship]}
+- {id: maastricht-scholarships, url: "https://www.maastrichtuniversity.nl/support/your-studies-begin/coming-maastricht-university-abroad/scholarships", kind: official, country: NL, refs: [maastricht-nlhp, maastricht]}
+- {id: rug-scholarships, url: "https://www.rug.nl/education/scholarships/", kind: official, country: NL, refs: [rug-eric-bleumink, rug]}
+- {id: eur-scholarships, url: "https://www.eur.nl/en/education/practical-matters/scholarships-grants/students-coming-rotterdam", kind: official, country: NL, refs: [eur]}
+- {id: ru-scholarships, url: "https://www.ru.nl/en/education/scholarships", kind: official, country: NL, refs: [ru]}
+- {id: utwente-scholarships, url: "https://www.utwente.nl/en/education/scholarship-finder/", kind: official, country: NL, refs: [utwente]}
+- {id: wur-scholarships, url: "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships", kind: official, country: NL, refs: [wur]}
+- {id: erasmus-mundus, url: "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en", kind: official, country: EU, refs: [erasmus-mundus]}
+
+# ── 🇺🇸 USA ──
+- {id: knight-hennessy, url: "https://knight-hennessy.stanford.edu/admission", kind: official, country: US, refs: [knight-hennessy, stanford]}
+- {id: fulbright, url: "https://foreign.fulbrightonline.org/", kind: official, country: US, refs: [fulbright-foreign]}
+- {id: aauw, url: "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/", kind: official, country: US, refs: [aauw-international], enabled: false, why: "site refuses automated requests (403)"}
+- {id: mit-intl-aid, url: "https://sfs.mit.edu/undergraduate-students/types-of-aid/international-students/", kind: official, country: US, refs: [us-need-blind-ug, mit], frequency: weekly, enabled: false, why: "site refuses automated requests (403)"}
+- {id: harvard-intl-aid, url: "https://college.harvard.edu/financial-aid/international-students", kind: official, country: US, refs: [us-need-blind-ug, harvard], frequency: weekly, enabled: false, why: "site refuses automated requests (403)"}
+- {id: princeton-intl-aid, url: "https://admission.princeton.edu/apply/international-students", kind: official, country: US, refs: [us-need-blind-ug, princeton], frequency: weekly}
+
+# ── 🇬🇧 UK ──
+- {id: chevening, url: "https://www.chevening.org/scholarships/", kind: official, country: GB, refs: [chevening]}
+- {id: cscuk, url: "https://cscuk.fcdo.gov.uk/scholarships/", kind: official, country: GB, refs: [commonwealth-masters]}
+- {id: gates-cambridge, url: "https://www.gatescambridge.org/apply/", kind: official, country: GB, refs: [gates-cambridge, cambridge]}
+- {id: clarendon, url: "https://www.ox.ac.uk/clarendon", kind: official, country: GB, refs: [clarendon, oxford], enabled: false, why: "site refuses automated requests (403)"}
+- {id: rhodes, url: "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/", kind: official, country: GB, refs: [rhodes]}
+- {id: great-scholarships, url: "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships", kind: official, country: GB, refs: [great-scholarships], enabled: false, why: "site refuses automated requests (403)"}
+- {id: edinburgh-scholarships, url: "https://www.ed.ac.uk/student-funding/postgraduate/international", kind: official, country: GB, refs: [edinburgh], frequency: weekly, enabled: false, why: "site refuses automated requests (403)"}
+
+# ── 🇸🇬 Singapore ──
+- {id: singa, url: "https://www.a-star.edu.sg/scholarships/home/scholarships", kind: official, country: SG, refs: [singa]}
+- {id: moe-tg, url: "https://www.moe.gov.sg/financial-matters/tuition-grant-scheme", kind: official, country: SG, refs: [moe-tuition-grant], frequency: weekly}
+
+# ── 🇯🇵 Japan ──
+- {id: studyinjapan-scholarships, url: "https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholarships", kind: official, country: JP, refs: [mext-embassy, mext-university]}
+- {id: jasso, url: "https://www.jasso.go.jp/en/study_j/scholarships/", kind: official, country: JP, refs: [jasso-honors], frequency: weekly}
+
+# ── 🇲🇾 Malaysia ──
+- {id: mis, url: "https://biasiswa.mohe.gov.my/INTER/index.php", kind: official, country: MY, refs: [mis]}
+
+# ── 🇦🇪 UAE ──
+- {id: mbzuai-admissions, url: "https://mbzuai.ac.ae/admissions/graduate-masters-admissions", kind: official, country: AE, refs: [mbzuai], enabled: false, why: "site refuses automated requests (403)"}
+- {id: ku-scholarships, url: "https://www.ku.ac.ae/scholarships", kind: official, country: AE, refs: [khalifa, ku]}
+- {id: nyuad-aid, url: "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid.html", kind: official, country: AE, refs: [nyuad-aid, nyuad]}
+
+# ── 🌍 Other countries ──
+- {id: daad-database, url: "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/", kind: official, country: DE, refs: [daad-study]}
+- {id: si-global-professionals, url: "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/", kind: official, country: SE, refs: [si-global-professionals]}
+- {id: eth-esop, url: "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html", kind: official, country: CH, refs: [eth-esop]}
+- {id: swiss-gov, url: "https://www.sbfi.admin.ch/sbfi/en/home/education/scholarships-and-grants/swiss-government-excellence-scholarships.html", kind: official, country: CH, refs: [swiss-gov-excellence]}
+- {id: eiffel, url: "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence", kind: official, country: FR, refs: [eiffel]}
+- {id: stipendium-hungaricum, url: "https://stipendiumhungaricum.hu/", kind: official, country: HU, refs: [stipendium-hungaricum]}
+- {id: turkiye-burslari, url: "https://www.turkiyeburslari.gov.tr/", kind: official, country: TR, refs: [turkiye-burslari], js: true, enabled: false, why: "JavaScript-only site: enable after `uv sync --extra js`"}
+- {id: hkpfs, url: "https://cerg1.ugc.edu.hk/hkpfs/index.html", kind: official, country: HK, refs: [hkpfs]}
+- {id: goi-ies, url: "https://hea.ie/policy/internationalisation/goi-ies/", kind: official, country: IE, refs: [goi-ies]}
+- {id: schwarzman, url: "https://www.schwarzmanscholars.org/", kind: official, country: CN, refs: [schwarzman], frequency: weekly, enabled: false, why: "site refuses automated requests (403)"}
+
+# ── 🤝 NGOs / foundations / development banks ──
+- {id: rotary-peace, url: "https://www.rotary.org/en/get-involved/our-programs/peace-fellowships", kind: official, country: INT, refs: [rotary-peace]}
+- {id: worldbank-jjwbgsp, url: "https://www.worldbank.org/en/programs/scholarships", kind: official, country: INT, refs: [jj-wbgsp]}
+- {id: opec-fund, url: "https://opecfund.org/what-we-do/special-initiatives/scholarship", kind: official, country: INT, refs: [opec-fund]}
+- {id: boell, url: "https://www.boell.de/en/scholarships", kind: official, country: DE, refs: [boell]}
+- {id: inlaks, url: "https://www.inlaksfoundation.org/", kind: official, country: INT, refs: [inlaks]}
+- {id: mastercard-scholars, url: "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/", kind: official, country: INT, refs: [mastercard-scholars], frequency: weekly}
+
+# ── 🔎 Aggregators (discovery: new schemes get verified against official pages) ──
+- {id: s4d-fully-funded, url: "https://www.scholars4dev.com/fully-funded-scholarships-international-students/", kind: aggregator, country: INT}
+- {id: s4d-asia, url: "https://www.scholars4dev.com/asia-scholarships-international-students/", kind: aggregator, country: INT}
+- {id: s4d-organizations, url: "https://www.scholars4dev.com/scholarships-by-global-institutions-organizations-foundations/", kind: aggregator, country: INT}
+- {id: s4d-usa, url: "https://www.scholars4dev.com/scholarships-in-usa-for-international-students/", kind: aggregator, country: US}
+- {id: opportunitydesk, url: "https://opportunitydesk.org/category/fellowships-and-scholarships/masters-postgraduate", kind: aggregator, country: INT}

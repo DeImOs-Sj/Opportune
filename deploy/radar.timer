@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Scholarship Radar every 4 days
+
+[Timer]
+OnCalendar=*-*-01,05,09,13,17,21,25,29 20:00
+# If the machine was off at 20:00, run as soon as it's back on.
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target
