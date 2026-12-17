@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14",
+ "generated": "2026-12-17",
  "closing_soon_days": 14,
  "nationality_groups": {
   "EEA": [
@@ -894,8 +894,8 @@
     "ALL"
    ],
    "women_only": false,
-   "status": "expected",
-   "status_label": "Expected",
+   "status": "closing_soon",
+   "status_label": "Closing soon",
    "deadline": "2026-12-15",
    "deadline_label": "~Dec 2026 (est.)",
    "deadline_tz": null,
@@ -1639,8 +1639,8 @@
     "ALL"
    ],
    "women_only": false,
-   "status": "expected",
-   "status_label": "Expected",
+   "status": "closing_soon",
+   "status_label": "Closing soon",
    "deadline": "2026-12-01",
    "deadline_label": "~Dec 2026 (est.)",
    "deadline_tz": null,
@@ -2727,8 +2727,8 @@
     "LISTED"
    ],
    "women_only": false,
-   "status": "expected",
-   "status_label": "Expected",
+   "status": "closing_soon",
+   "status_label": "Closing soon",
    "deadline": "2026-12-01",
    "deadline_label": "~Dec 2026 (est.)",
    "deadline_tz": null,
@@ -2781,8 +2781,8 @@
     "ALL"
    ],
    "women_only": false,
-   "status": "expected",
-   "status_label": "Expected",
+   "status": "closing_soon",
+   "status_label": "Closing soon",
    "deadline": "2026-12-15",
    "deadline_label": "~Dec 2026 (est.)",
    "deadline_tz": null,
