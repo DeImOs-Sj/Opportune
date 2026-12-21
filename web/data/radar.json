@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-17",
+ "generated": "2026-12-21",
  "closing_soon_days": 14,
  "nationality_groups": {
   "EEA": [
@@ -346,8 +346,8 @@
     "LISTED"
    ],
    "women_only": false,
-   "status": "open",
-   "status_label": "Open",
+   "status": "closing_soon",
+   "status_label": "Closing soon",
    "deadline": "2027-01-01",
    "deadline_label": "1 Jan 2027",
    "deadline_tz": "CET",
@@ -4487,8 +4487,8 @@
     "ALL"
    ],
    "women_only": false,
-   "status": "open",
-   "status_label": "Open",
+   "status": "closing_soon",
+   "status_label": "Closing soon",
    "deadline": "2027-01-01",
    "deadline_label": "1 Jan 2027",
    "deadline_tz": "Europe/Amsterdam",
